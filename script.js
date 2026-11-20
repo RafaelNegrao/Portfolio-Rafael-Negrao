@@ -463,6 +463,124 @@
     }
   }
 
+  class FullPageScrollController {
+    constructor(sections, modal) {
+      this.sections = Array.from(sections);
+      this.modal = modal;
+      this.isAnimating = false;
+      this.wheelLockUntil = 0;
+      this.prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+    }
+
+    init() {
+      if (!this.sections.length || this.prefersReducedMotion) return;
+
+      window.addEventListener("wheel", (e) => this.onWheel(e), { passive: false });
+      window.addEventListener("keydown", (e) => this.onKeyDown(e));
+    }
+
+    isEnabled() {
+      const modalOpen = this.modal && this.modal.classList.contains("is-open");
+      return (
+        !modalOpen &&
+        window.innerWidth > 860 &&
+        window.innerHeight > 680
+      );
+    }
+
+    getCurrentIndex() {
+      const mid = window.scrollY + window.innerHeight * 0.45;
+      let index = 0;
+      for (let i = 0; i < this.sections.length; i++) {
+        if (mid >= this.sections[i].offsetTop) {
+          index = i;
+        }
+      }
+      return index;
+    }
+
+    onWheel(e) {
+      if (!this.isEnabled()) return;
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      if (Math.abs(e.deltaY) < 8) return;
+
+      e.preventDefault();
+
+      const now = performance.now();
+      if (this.isAnimating || now < this.wheelLockUntil) return;
+
+      const direction = e.deltaY > 0 ? 1 : -1;
+      const targetIndex = Math.min(
+        this.sections.length - 1,
+        Math.max(0, this.getCurrentIndex() + direction)
+      );
+
+      if (targetIndex === this.getCurrentIndex() && direction === 1 && targetIndex === this.sections.length - 1) {
+        return;
+      }
+
+      this.scrollToSection(targetIndex);
+    }
+
+    onKeyDown(e) {
+      if (!this.isEnabled() || this.isAnimating) return;
+
+      const tag = document.activeElement ? document.activeElement.tagName : "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+      if (e.key === "ArrowDown" || e.key === "PageDown") {
+        e.preventDefault();
+        const next = Math.min(this.sections.length - 1, this.getCurrentIndex() + 1);
+        this.scrollToSection(next);
+      } else if (e.key === "ArrowUp" || e.key === "PageUp") {
+        e.preventDefault();
+        const prev = Math.max(0, this.getCurrentIndex() - 1);
+        this.scrollToSection(prev);
+      }
+    }
+
+    scrollToSection(index) {
+      const targetEl = this.sections[index];
+      if (!targetEl) return;
+
+      const startY = window.scrollY;
+      const maxScroll =
+        document.documentElement.scrollHeight - window.innerHeight;
+      const targetY = Math.min(maxScroll, targetEl.offsetTop);
+
+      if (Math.abs(targetY - startY) < 2) return;
+
+      this.isAnimating = true;
+      const duration = 740;
+      const startTime = performance.now();
+
+      const easeInOutCubic = (t) =>
+        t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+      const step = (now) => {
+        const elapsed = now - startTime;
+        const progress = Math.min(1, elapsed / duration);
+        const eased = easeInOutCubic(progress);
+
+        window.scrollTo({
+          top: startY + (targetY - startY) * eased,
+          behavior: "instant",
+        });
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          this.isAnimating = false;
+          this.wheelLockUntil = performance.now() + 140;
+        }
+      };
+
+      requestAnimationFrame(step);
+    }
+  }
+
   /* ---------------------------------------------------
    * App initialization
    * --------------------------------------------------- */
@@ -493,6 +611,10 @@
     document.getElementById("projPrev"),
     document.getElementById("projNext")
   );
+  const fullPageScrollController = new FullPageScrollController(
+    document.querySelectorAll("main section[id]"),
+    document.getElementById("projectModal")
+  );
 
   const i18nController = new I18nController(
     document.getElementById("langToggle"),
@@ -511,5 +633,6 @@
   revealObserver.init();
   modalController.init();
   carouselController.init();
+  fullPageScrollController.init();
   i18nController.init();
 })();

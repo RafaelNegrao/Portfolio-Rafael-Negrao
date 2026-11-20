@@ -11,7 +11,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -84,7 +83,7 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   transition: background-color var(--transition), color var(--transition);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -154,38 +153,8 @@ strong {
   height: 4.5rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 1.5rem;
-}
-
-.nav__brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  font-family: var(--font-heading);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-.nav__monogram {
-  display: inline-grid;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 8px;
-  background: var(--accent-soft);
-  color: var(--accent-text);
-  font-size: 0.82rem;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-}
-
-.nav__brand-name {
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--text);
 }
 
 .nav__menu {
@@ -388,10 +357,12 @@ strong {
 /* HERO                                                  */
 /* ===================================================== */
 .hero {
-  min-height: min(92vh, 820px);
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 6.5rem 0 4rem;
+  padding: 5.5rem 0 3rem;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
 .hero__grid {
@@ -399,6 +370,16 @@ strong {
   grid-template-columns: 1.25fr 0.85fr;
   align-items: center;
   gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.hero__name {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 1.6vw + 0.8rem, 2rem);
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
 }
 
 .hero__eyebrow {
@@ -530,8 +511,18 @@ strong {
 /* SEÇÕES                                                */
 /* ===================================================== */
 .section {
-  padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5.5rem 0 3rem;
   border-top: 1px solid var(--border);
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+#contact.section {
+  min-height: calc(100vh - 5.25rem);
 }
 
 .section__head {
