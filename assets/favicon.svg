@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0a0f14"/>
-  <text x="50%" y="50%" dy="2" text-anchor="middle" dominant-baseline="central"
-        font-family="'Space Grotesk', Inter, sans-serif" font-size="30" font-weight="700" fill="#8b5cf6">RN</text>
+  <rect width="64" height="64" rx="16" fill="#131b16"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#8eb698" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="50%" y="50%" dy="1" text-anchor="middle" dominant-baseline="central"
+        font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.5" fill="#f2f4ef">RN</text>
 </svg>

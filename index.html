@@ -1,42 +1,42 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- ============ SEO ============ -->
-  <title>Rafael Negrão de Souza · Engenheiro de Dados Jr.</title>
-  <meta name="description" content="Engenheiro de Dados Jr. Crio aplicações, pipelines ETL e dashboards que a operação realmente usa. Python, SQL, TypeScript, Node.js e Electron." />
+  <title>Rafael Negrão de Souza · Junior Software Engineer</title>
+  <meta name="description" content="Junior Software Engineer. I build internal applications, ETL pipelines, and dashboards that operations actually use. Python, SQL, TypeScript, Node.js, and Electron." />
   <meta name="author" content="Rafael Negrão de Souza" />
-  <meta name="keywords" content="Junior Data Engineer, Engenheiro de Dados Jr., Python, SQL, TypeScript, Electron, Tauri, ETL, Power BI, AWS, Rafael Negrão" />
-  <meta name="theme-color" content="#0a0f14" />
+  <meta name="keywords" content="Junior Software Engineer, Software Engineer, Python, SQL, TypeScript, Electron, Tauri, ETL, Power BI, AWS, Rafael Negrão" />
+  <meta name="theme-color" content="#131b16" />
 
   <!-- ============ Favicon ============ -->
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
 
   <!-- ============ Open Graph ============ -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Rafael Negrão de Souza · Engenheiro de Dados Jr." />
-  <meta property="og:description" content="Crio aplicações, pipelines e dashboards que a operação realmente usa." />
+  <meta property="og:title" content="Rafael Negrão de Souza · Junior Software Engineer" />
+  <meta property="og:description" content="I build internal applications, ETL pipelines, and dashboards that operations actually use." />
   <meta property="og:image" content="assets/foto.png" />
   <meta property="og:url" content="https://rafaelnegrao.github.io/" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
 
   <!-- ============ Twitter Card ============ -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Rafael Negrão de Souza · Engenheiro de Dados Jr." />
-  <meta name="twitter:description" content="Crio aplicações, pipelines e dashboards que a operação realmente usa." />
+  <meta name="twitter:title" content="Rafael Negrão de Souza · Junior Software Engineer" />
+  <meta name="twitter:description" content="I build internal applications, ETL pipelines, and dashboards that operations actually use." />
   <meta name="twitter:image" content="assets/foto.png" />
 
-  <!-- ============ Fontes (Google Fonts, font-display: swap) ============ -->
+  <!-- ============ Fonts ============ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=5" />
 
-  <!-- Evita flash de tema errado: aplica o tema salvo antes do paint -->
+  <!-- Apply saved theme before paint to prevent flash -->
   <script>
     (function () {
       try {
@@ -49,16 +49,10 @@
 
 <body>
   <!-- ===================================================== -->
-  <!-- FUNDO INTERATIVO DA PÁGINA                           -->
-  <!-- ===================================================== -->
-  <canvas id="bg-particles" class="bg-particles" aria-hidden="true"></canvas>
-
-  <!-- SPRITE DE ÍCONES (definições reutilizadas via <use>)  -->
-  <!-- Marcas: ícones oficiais (simple-icons). Genéricos: traço. -->
+  <!-- ICON SPRITE                                           -->
   <!-- ===================================================== -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <!-- Marcas (fill) -->
       <symbol id="ic-python" viewBox="0 0 24 24"><path fill="currentColor" d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></symbol>
       <symbol id="ic-typescript" viewBox="0 0 24 24"><path fill="currentColor" d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></symbol>
       <symbol id="ic-javascript" viewBox="0 0 24 24"><path fill="currentColor" d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol>
@@ -81,52 +75,49 @@
       <symbol id="ic-google" viewBox="0 0 24 24"><path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></symbol>
       <symbol id="ic-databricks" viewBox="0 0 24 24"><path fill="currentColor" d="M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z"/></symbol>
       <symbol id="ic-snowflake" viewBox="0 0 24 24"><path fill="currentColor" d="M7.602 12.4c.038-.151.076-.304.076-.456 0-.114-.038-.228-.038-.342-.114-.343-.304-.647-.646-.838l-4.87-2.777c-.685-.38-1.56-.152-1.94.533-.381.685-.153 1.56.532 1.94l2.701 1.56-2.701 1.56c-.685.38-.913 1.256-.533 1.94.38.685 1.256.914 1.94.533l4.832-2.777c.343-.267.571-.533.647-.876zm1.332 2.626c-.266-.038-.57.038-.837.19l-4.832 2.777c-.685.38-.913 1.256-.532 1.94.38.686 1.255.914 1.94.533l2.701-1.56v3.12c0 .8.647 1.408 1.446 1.408.799 0 1.407-.647 1.407-1.408v-5.592c0-.761-.57-1.37-1.293-1.408zm4.946-6.088c.266.038.57-.038.837-.19l4.832-2.777c.685-.38.913-1.256.532-1.94-.38-.686-1.255-.914-1.94-.533l-2.701 1.56V1.975c0-.799-.647-1.408-1.446-1.408-.799 0-1.446.609-1.446 1.408V7.53c0 .76.609 1.37 1.332 1.407zM3.265 5.97l4.832 2.777c.266.152.533.19.837.19.723-.038 1.331-.684 1.331-1.407V1.975c0-.799-.646-1.408-1.407-1.408-.799 0-1.446.647-1.446 1.408v3.12l-2.701-1.56c-.685-.38-1.56-.152-1.94.533-.419.646-.19 1.521.494 1.902zm9.093 6.011a.412.412 0 00-.114-.266l-.57-.571a.346.346 0 00-.267-.114.412.412 0 00-.266.114l-.571.57a.411.411 0 00-.114.267c0 .076.038.19.114.267l.57.57a.345.345 0 00.267.114c.076 0 .19-.038.266-.114l.571-.57a.412.412 0 00.114-.267zm1.598.533L11.94 14.53c-.039.038-.153.114-.229.114h-.608a.411.411 0 01-.267-.114L8.82 12.514a.408.408 0 01-.076-.229v-.608c0-.076.038-.19.114-.267l2.016-2.016a.41.41 0 01.267-.114h.608a.41.41 0 01.267.114l2.016 2.016a.347.347 0 01.114.267v.608c-.076.077-.114.19-.19.229zm5.593 5.44l-4.832-2.777c-.266-.152-.57-.19-.837-.152-.723.038-1.332.684-1.332 1.408v5.554c0 .8.647 1.408 1.408 1.408.799 0 1.446-.647 1.446-1.408v-3.12l2.7 1.56c.686.38 1.561.152 1.941-.533.419-.646.19-1.521-.494-1.94zm2.549-7.533l-2.701 1.56 2.7 1.56c.686.38.914 1.256.533 1.94-.38.685-1.255.913-1.94.533l-4.832-2.778a1.644 1.644 0 01-.647-.798c-.037-.153-.076-.305-.076-.457 0-.114.039-.228.039-.342.114-.343.342-.647.646-.837l4.832-2.778c.685-.38 1.56-.152 1.94.533.457.609.19 1.484-.494 1.864"/></symbol>
-      <!-- Genéricos (traço) -->
       <symbol id="ic-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></symbol>
       <symbol id="ic-etl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14"/><path d="m14 4 3 3-3 3"/><path d="M21 17H7"/><path d="m10 14-3 3 3 3"/></symbol>
       <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-4"/><path d="M12 16V8"/><path d="M17 16v-6"/></symbol>
       <symbol id="ic-agile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v5h-5"/></symbol>
       <symbol id="ic-model" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51 15.42 17.49"/><path d="M15.41 6.51 8.59 10.49"/></symbol>
-      <symbol id="ic-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
     </defs>
   </svg>
 
   <!-- ===================================================== -->
-  <!-- NAVEGAÇÃO FIXA                                         -->
+  <!-- NAVIGATION                                            -->
   <!-- ===================================================== -->
   <header class="site-header" id="top">
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="#hero" class="nav__brand" aria-label="Ir para o topo">RN<span class="nav__brand-dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#hero" class="nav__brand" aria-label="Back to top">
+        <span class="nav__monogram">RN</span>
+        <span class="nav__brand-name">Rafael Negrão de Souza</span>
+      </a>
 
-      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
+      <button class="nav__toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
       </button>
 
       <ul class="nav__menu" id="navMenu">
-        <li><a href="#sobre" class="nav__link" data-en="About" data-pt="Sobre">About</a></li>
-        <li><a href="#projetos" class="nav__link" data-en="Projects" data-pt="Projetos">Projects</a></li>
+        <li><a href="#about" class="nav__link" data-en="About" data-pt="Sobre">About</a></li>
+        <li><a href="#projects" class="nav__link" data-en="Projects" data-pt="Projetos">Projects</a></li>
         <li><a href="#stack" class="nav__link">Stack</a></li>
-        <li><a href="#formacao" class="nav__link" data-en="Education" data-pt="Formação">Education</a></li>
+        <li><a href="#education" class="nav__link" data-en="Education" data-pt="Formação">Education</a></li>
         <li><a href="#hobbies" class="nav__link">Hobbies</a></li>
-        <li><a href="#contato" class="nav__link" data-en="Contact" data-pt="Contato">Contact</a></li>
-        <li>
-          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language / Mudar idioma" title="EN / PT">
-            <span class="lang-toggle__opt" data-lang="en">EN</span>
+        <li><a href="#contact" class="nav__link" data-en="Contact" data-pt="Contato">Contact</a></li>
+        <li class="nav__controls">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language" title="EN / PT">
+            <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
             <span class="lang-toggle__sep" aria-hidden="true">/</span>
-            <span class="lang-toggle__opt is-active" data-lang="pt">PT</span>
+            <span class="lang-toggle__opt" data-lang="pt">PT</span>
           </button>
-        </li>
-        <li>
-          <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro e escuro" title="Alternar tema">
-            <!-- Ícone sol -->
-            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
             </svg>
-            <!-- Ícone lua -->
-            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
             </svg>
           </button>
@@ -137,292 +128,97 @@
 
   <main>
     <!-- ===================================================== -->
-    <!-- 1. HERO                                                -->
+    <!-- 1. HERO                                               -->
     <!-- ===================================================== -->
     <section class="hero" id="hero">
-      <!-- Fundo: gradiente sutil + linhas onduladas (geradas via JS) -->
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__waves" data-hero-waves aria-hidden="true"></div>
-
-      <div class="container hero__inner">
+      <div class="container hero__grid">
         <div class="hero__content reveal">
-          <!-- Foto à esquerda; ícones, nome e cargo à direita -->
-          <div class="hero__id">
-            <img
-              class="hero__photo"
-              src="assets/foto.png"
-              alt="Foto de Rafael Negrão de Souza"
-              width="120"
-              height="120"
-              loading="eager"
-            />
-            <div class="hero__id-text">
-              <div class="hero__socials">
-                <a href="https://github.com/RafaelNegrao" target="_blank" rel="noopener noreferrer" class="hero__social" aria-label="GitHub">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/rafael-negrao-de-souza" target="_blank" rel="noopener noreferrer" class="hero__social" aria-label="LinkedIn">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-                </a>
-                <a href="assets/curriculo_Rafael_Negrao_de_Souza.pdf" download class="hero__social hero__social--cv" aria-label="Baixar currículo (PDF)" title="Baixar currículo (PDF)">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg>
-                  <span class="hero__social-text" data-en="Resume" data-pt="Currículo">Resume</span>
-                </a>
-              </div>
-              <h1 class="hero__name">Rafael Negrão de Souza</h1>
-              <p class="hero__subtitle" data-en="Junior Data Engineer" data-pt="Engenheiro de Dados Jr.">Engenheiro de Dados Jr.</p>
-            </div>
+          <p class="hero__eyebrow" data-en="Junior Software Engineer" data-pt="Engenheiro de Software Jr.">Junior Software Engineer</p>
+
+          <h1 class="hero__title"
+            data-en="Data and systems that work.<br>From database to screen."
+            data-pt="Dados e sistemas que funcionam.<br>Do banco até a tela.">
+            Data and systems that work.<br>From database to screen.
+          </h1>
+
+          <p class="hero__lead"
+            data-en="I'm Rafael Negrão. I build ETL pipelines, dashboards, and internal applications with Python, SQL, TypeScript, and Electron, focused on what operations actually use."
+            data-pt="Sou Rafael Negrão. Construo pipelines ETL, dashboards e aplicações internas com Python, SQL, TypeScript e Electron, focando no que a operação realmente usa.">
+            I'm Rafael Negrão. I build ETL pipelines, dashboards, and internal applications with Python, SQL, TypeScript, and Electron, focused on what operations actually use.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary" data-en="View projects" data-pt="Ver projetos">View projects</a>
+            <a href="#contact" class="btn btn--ghost" data-en="Get in touch" data-pt="Falar comigo">Get in touch</a>
+          </div>
+
+          <div class="hero__links">
+            <a href="https://github.com/RafaelNegrao" target="_blank" rel="noopener noreferrer" class="hero__link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-github"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rafael-negrao-de-souza" target="_blank" rel="noopener noreferrer" class="hero__link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="assets/curriculo_Rafael_Negrao_de_Souza.pdf" download class="hero__link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg>
+              <span data-en="Resume (PDF)" data-pt="Currículo (PDF)">Resume (PDF)</span>
+            </a>
           </div>
         </div>
 
-        <!-- Showcase: pipeline ETL animado -->
-        <div class="hero__showcase reveal">
-          <!-- Datasheet — ciclo: matriz → resolver → gráfico → storytelling -->
-          <div class="datasheet" aria-hidden="true">
-            <div class="datasheet__bar">
-              <span class="datasheet__dot"></span>
-              <span class="datasheet__dot"></span>
-              <span class="datasheet__dot"></span>
-              <span class="datasheet__title">pipeline_output</span>
-
-              <!-- Indicador minimalista de etapas (6 dots) -->
-              <div class="datasheet__steps">
-                <span class="datasheet__step-dot ds-step-1" title="Extract"></span>
-                <span class="datasheet__step-dot ds-step-2" title="SQL Query"></span>
-                <span class="datasheet__step-dot ds-step-3" title="Clean"></span>
-                <span class="datasheet__step-dot ds-step-4" title="Load Lakehouse"></span>
-                <span class="datasheet__step-dot ds-step-5" title="Chart"></span>
-                <span class="datasheet__step-dot ds-step-6" title="Insights"></span>
-              </div>
-            </div>
-
-            <div class="datasheet__stages">
-              <!-- FASE 1: Matriz bruta -->
-              <div class="datasheet__phase ds-phase-1">
-                <div class="ds-tables-split">
-                  <div>
-                    <div class="ds-label">raw_data.csv</div>
-                    <table class="ds-table">
-                      <thead>
-                        <tr>
-                          <th data-en="id" data-pt="id">id</th>
-                          <th data-en="name" data-pt="nome">name</th>
-                          <th data-en="revenue" data-pt="receita">revenue</th>
-                          <th data-en="plan_id" data-pt="plan_id">plan_id</th>
-                        </tr>
-                      </thead>
-                      <tbody id="rawTableBody">
-                        <!-- Populated via Javascript -->
-                      </tbody>
-                    </table>
-                  </div>
-                  <div>
-                    <div class="ds-label">plans.csv</div>
-                    <table class="ds-table">
-                      <thead>
-                        <tr>
-                          <th>plan_id</th>
-                          <th data-en="plan" data-pt="plano">plan</th>
-                        </tr>
-                      </thead>
-                      <tbody id="plansTableBody">
-                        <!-- Populated via Javascript -->
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-                <div class="ds-status ds-status--err" style="margin-top: 0.4rem;">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                  <span class="ds-typewriter" data-en="2 files loaded · 9 schema issues detected" data-pt="2 arquivos carregados · 9 problemas estruturais">2 files loaded · 9 schema issues detected</span>
-                </div>
-              </div>
-
-              <!-- FASE 2: Consulta SQL de transformação -->
-              <div class="datasheet__phase ds-phase-2">
-                <div class="ds-label">transform.sql</div>
-                <div class="ds-sql">
-                  <pre class="ds-sql__code"><code class="ds-sql-typewriter"><span class="sql-key">SELECT</span>
-  COALESCE(R.ID, <span class="sql-func">GENERATE_UUID</span>()) <span class="sql-key">AS</span> ID,
-  <span class="sql-func">INITCAP</span>(<span class="sql-func">TRIM</span>(R.NAME)) <span class="sql-key">AS</span> NAME,
-  <span class="sql-func">CAST</span>(R.REVENUE <span class="sql-key">AS</span> <span class="sql-type">DECIMAL</span>) <span class="sql-key">AS</span> REVENUE,
-  P.PLAN_NAME <span class="sql-key">AS</span> PLAN
-<span class="sql-key">FROM</span> RAW_DATA R
-<span class="sql-key">LEFT JOIN</span> PLANS P <span class="sql-key">ON</span> R.PLAN_ID = P.PLAN_ID;</code></pre>
-                </div>
-                <div class="ds-status ds-status--accent">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/></svg>
-                  <span class="ds-typewriter" data-en="joining tables and writing Delta Lake..." data-pt="unindo tabelas e escrevendo Delta Lake...">joining tables and writing Delta Lake...</span>
-                </div>
-              </div>
-
-              <!-- FASE 3: Dados resolvidos -->
-              <div class="datasheet__phase ds-phase-3">
-                <div class="ds-label">clean_output.parquet</div>
-                <div class="ds-phase-body">
-                  <table class="ds-table ds-table--clean">
-                    <thead>
-                      <tr>
-                        <th data-en="id" data-pt="id">id</th>
-                        <th data-en="name" data-pt="nome">name</th>
-                        <th data-en="revenue" data-pt="receita">revenue</th>
-                        <th data-en="plan" data-pt="plano">plan</th>
-                      </tr>
-                    </thead>
-                    <tbody id="cleanTableBody">
-                      <!-- Populated via Javascript -->
-                    </tbody>
-                  </table>
-                </div>
-                <div class="ds-status ds-status--ok">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  <span class="ds-typewriter" data-en="transform complete · saved to AWS S3" data-pt="transformação concluída · salvo no AWS S3">transform complete · saved to AWS S3</span>
-                </div>
-              </div>
-
-              <!-- FASE 4: Carga / Lakehouse (Databricks + AWS S3) -->
-              <div class="datasheet__phase ds-phase-4">
-                <div class="ds-label">lakehouse_load.flow</div>
-                
-                <div class="ds-phase-body">
-                  <div class="ds-flow">
-                    <!-- Bloco Databricks -->
-                    <div class="ds-flow__node ds-flow__node--db">
-                      <svg class="ds-flow__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-databricks"/></svg>
-                    </div>
-
-                    <!-- Linha de Fluxo -->
-                    <div class="ds-flow__connector">
-                      <div class="ds-flow__pulse"></div>
-                    </div>
-
-                    <!-- Bloco AWS S3 -->
-                    <div class="ds-flow__node ds-flow__node--aws">
-                      <svg class="ds-flow__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-aws"/></svg>
-                    </div>
-                  </div>
-
-                  <!-- Barra de Progresso com degradê -->
-                  <div class="ds-flow__progress-wrapper">
-                    <div class="ds-flow__progress-info">
-                      <span class="ds-typewriter" data-en="Writing Delta Lake format..." data-pt="Escrevendo formato Delta Lake...">Writing Delta Lake format...</span>
-                      <span class="ds-flow__percentage">92%</span>
-                    </div>
-                    <div class="ds-flow__progress-track">
-                      <div class="ds-flow__progress-fill"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ds-status ds-status--ok">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  <span class="ds-typewriter" data-en="synced to Amazon S3" data-pt="sincronizado no Amazon S3">synced to Amazon S3</span>
-                </div>
-              </div>
-
-              <!-- FASE 5: Gráficos (Barras e Linha) -->
-              <div class="datasheet__phase ds-phase-5">
-                <div class="ds-label" data-en="revenue_analysis.png" data-pt="analise_faturamento.png">revenue_analysis.png</div>
-                <div class="ds-charts-wrapper">
-                  <!-- Gráfico de barras -->
-                  <div class="ds-chart" id="barChartContainer">
-                    <!-- Populated via Javascript -->
-                  </div>
-
-                  <!-- Gráfico de linha com degradê (SVG) -->
-                  <div class="ds-line-chart-container">
-                    <svg class="ds-line-chart" viewBox="0 0 120 70">
-                      <defs>
-                        <linearGradient id="chart-grad" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.35"/>
-                          <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.00"/>
-                        </linearGradient>
-                      </defs>
-                      <line x1="10" y1="10" x2="110" y2="10" stroke="var(--border)" stroke-dasharray="2 2" stroke-width="0.5"/>
-                      <line x1="10" y1="35" x2="110" y2="35" stroke="var(--border)" stroke-dasharray="2 2" stroke-width="0.5"/>
-                      <line x1="10" y1="60" x2="110" y2="60" stroke="var(--border)" stroke-dasharray="2 2" stroke-width="0.5"/>
-                      <path class="ds-line-chart__area" d="M 10 60 L 10 50 Q 35 25 60 40 T 110 15 L 110 60 Z" fill="url(#chart-grad)"/>
-                      <path class="ds-line-chart__line" d="M 10 50 Q 35 25 60 40 T 110 15" fill="none" stroke="var(--accent)" stroke-width="2"/>
-                      <circle cx="10" cy="50" r="2" fill="var(--accent)"/>
-                      <circle cx="60" cy="40" r="2" fill="var(--accent)"/>
-                      <circle cx="110" cy="15" r="2.5" fill="#fff" stroke="var(--accent)" stroke-width="1"/>
-                      <text x="10" y="68" class="ds-line-chart__label">Q1</text>
-                      <text x="60" y="68" class="ds-line-chart__label">Q2</text>
-                      <text x="110" y="68" class="ds-line-chart__label">Q3</text>
-                    </svg>
-                  </div>
-                </div>
-
-                <div class="ds-status ds-status--accent">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
-                  <span class="ds-typewriter" data-en="visualization generated" data-pt="visualização gerada">visualization generated</span>
-                </div>
-              </div>
-
-              <!-- FASE 6: Storytelling -->
-              <div class="datasheet__phase ds-phase-6">
-                <div class="ds-label">insights_summary.md</div>
-                
-                <div class="ds-kpis" id="kpiContainer">
-                  <!-- Populated via Javascript -->
-                </div>
-
-                <div class="ds-status ds-status--ok">
-                  <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                  <span class="ds-typewriter" data-en="exported to Power BI" data-pt="exportado para o Power BI">exported to Power BI</span>
-                </div>
-              </div>
-            </div>
+        <div class="hero__media reveal">
+          <div class="hero__portrait">
+            <img
+              src="assets/foto.png"
+              alt="Photo of Rafael Negrão de Souza"
+              width="420"
+              height="500"
+              loading="eager"
+            />
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===================================================== -->
-    <!-- 2. SOBRE                                               -->
+    <!-- 2. ABOUT                                              -->
     <!-- ===================================================== -->
-    <section class="section" id="sobre">
+    <section class="section" id="about">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">01</span>
-          <h2 class="section__title" data-en="About" data-pt="Sobre">About</h2>
+          <span class="section__eyebrow" data-en="01 · About" data-pt="01 · Sobre">01 · About</span>
+          <h2 class="section__title" data-en="Who I am and how I work" data-pt="Quem sou e como trabalho">Who I am and how I work</h2>
         </header>
 
         <div class="about">
           <div class="about__text reveal">
             <p
-              data-en="Data Analyst and Software Developer with experience building internal applications, ETL pipelines, dashboards and process automation solutions, from requirements gathering to production deployment. Proficient in <strong>Python, SQL, Power BI, Node.js and Electron</strong>."
-              data-pt="Analista de Dados e Desenvolvedor de Software com experiência na construção de aplicações internas, pipelines de ETL, dashboards e soluções de automação de processos, do levantamento de requisitos ao deploy em produção. Domínio de <strong>Python, SQL, Power BI, Node.js e Electron</strong>.">
-              Data Analyst and Software Developer with experience building
-              internal applications, ETL pipelines, dashboards and process
-              automation solutions, from requirements gathering to production
-              deployment. Proficient in
-              <strong>Python, SQL, Power BI, Node.js and Electron</strong>.
+              data-en="Production Engineering graduate with experience in data analysis, routine automation, and application development at Cummins, using <strong>Python, SQL, Power BI, TypeScript, and Electron</strong>."
+              data-pt="Formando em Engenharia de Produção, com experiência em análise de dados, automação de rotinas e desenvolvimento de aplicações na Cummins, utilizando <strong>Python, SQL, Power BI, TypeScript e Electron</strong>.">
+              Production Engineering graduate with experience in data analysis, routine automation, and application development at Cummins, using <strong>Python, SQL, Power BI, TypeScript, and Electron</strong>.
             </p>
             <p
-              data-en="Degree in Production Engineering focused on operational efficiency and data-driven decisions. Currently also studying Systems Analysis and Development."
-              data-pt="Formação em Engenharia de Produção com foco em eficiência operacional e decisões orientadas por dados. Curso Análise e Desenvolvimento de Sistemas em paralelo.">
-              Degree in Production Engineering focused on operational efficiency
-              and data-driven decisions. Currently also studying Systems Analysis
-              and Development.
-            </p>
-            <p data-en="Born and raised in the city of São Paulo." data-pt="Nascido e criado em São Paulo capital.">
-              Born and raised in the city of São Paulo.
+              data-en="I am transitioning into data engineering and attending Escola da Nuvem to deepen my knowledge of <strong>AWS</strong>, while also studying Systems Analysis and Development. I am looking for a Junior Software Engineer opportunity to apply these skills and keep growing."
+              data-pt="Estou em transição para a área de engenharia de dados e cursando a Escola da Nuvem, aprofundando conhecimentos em <strong>AWS</strong>, além de cursar Análise e Desenvolvimento de Sistemas em paralelo. Busco uma oportunidade como engenheiro de software júnior para aplicar esses aprendizados e seguir me desenvolvendo.">
+              I am transitioning into data engineering and attending Escola da Nuvem to deepen my knowledge of <strong>AWS</strong>, while also studying Systems Analysis and Development. I am looking for a Junior Software Engineer opportunity to apply these skills and keep growing.
             </p>
 
             <ul class="about__meta">
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Vila Matilde, São Paulo, SP
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>São Paulo, SP · Brazil</span>
               </li>
               <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
                 <span data-en="Open to new opportunities" data-pt="Aberto a novas oportunidades">Open to new opportunities</span>
               </li>
             </ul>
           </div>
 
-          <aside class="about__stack reveal" aria-label="Stack principal">
-            <p class="about__stack-label" data-en="Main stack" data-pt="Stack principal">Main stack</p>
+          <aside class="about__stack reveal" aria-label="Core stack">
+            <p class="about__stack-label" data-en="Core stack" data-pt="Stack principal">Core stack</p>
             <ul class="chips">
               <li class="chip"><svg class="chip__icon" aria-hidden="true"><use href="#ic-python"/></svg>Python</li>
               <li class="chip"><svg class="chip__icon" aria-hidden="true"><use href="#ic-db"/></svg>SQL</li>
@@ -432,7 +228,6 @@
               <li class="chip"><svg class="chip__icon" aria-hidden="true"><use href="#ic-tauri"/></svg>Tauri</li>
               <li class="chip"><svg class="chip__icon" aria-hidden="true"><use href="#ic-postgresql"/></svg>PostgreSQL</li>
               <li class="chip"><svg class="chip__icon" aria-hidden="true"><use href="#ic-powerbi"/></svg>Power BI</li>
-
             </ul>
           </aside>
         </div>
@@ -440,188 +235,242 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 3. PROJETOS                                            -->
+    <!-- 3. PROJECTS                                           -->
     <!-- ===================================================== -->
-    <section class="section" id="projetos">
+    <section class="section" id="projects">
       <div class="container">
-        <header class="section__head reveal">
-          <span class="section__index">02</span>
-          <h2 class="section__title" data-en="Projects" data-pt="Projetos">Projects</h2>
+        <header class="section__head projects-head reveal">
+          <div>
+            <span class="section__eyebrow" data-en="02 · Projects" data-pt="02 · Projetos">02 · Projects</span>
+            <h2 class="section__title" data-en="Selected work" data-pt="Projetos em destaque">Selected work</h2>
+          </div>
+          <div class="carousel-nav" aria-label="Projects carousel controls">
+            <button class="carousel-btn" id="projPrev" type="button" aria-label="Previous project">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+            </button>
+            <button class="carousel-btn" id="projNext" type="button" aria-label="Next project">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+            </button>
+          </div>
         </header>
 
-        <div class="projects">
-          <!-- Projeto 1 -->
+        <div class="projects" id="projectsTrack">
+          <!-- Project 1 -->
           <article class="card reveal">
-            <div class="card__top">
-              <h3 class="card__title">Tooling Control App</h3>
-              <span class="card__company">Cummins Inc</span>
+            <div class="card__poster">
+              <img src="assets/Projetos/Tooling%20control.png" alt="Tooling Control App" loading="lazy">
+              <span class="card__badge" data-en="Single Source" data-pt="Fonte Única">Single Source</span>
             </div>
-            <p class="card__desc"
-              data-en="Desktop application for managing the lifecycle of industrial tooling spread across hundreds of suppliers. I centralized data and documents into a single source of truth, eliminating parallel spreadsheet records, and digitized the corporate work instruction inside the system. Multi-user support and automatic expiration alerts."
-              data-pt="Aplicação desktop para gestão do ciclo de vida de ferramentais industriais distribuídos em centenas de fornecedores. Centralizei dados e documentos em uma única fonte de verdade, eliminando registros paralelos em planilhas, e digitalizei o work instruction corporativo dentro do sistema. Suporte multiusuário e alertas automáticos de validade.">
-              Desktop application for managing the lifecycle of industrial tooling
-              spread across hundreds of suppliers. I centralized data and documents
-              into a single source of truth, eliminating parallel spreadsheet
-              records, and digitized the corporate work instruction inside the
-              system. Multi-user support and automatic expiration alerts.
-            </p>
-            <p class="card__metric">
-              <span class="card__metric-value" data-en="Data Optimization" data-pt="Otimização de Dados">Data Optimization</span>
-              <span class="card__metric-label" data-en="and tooling queries" data-pt="e consulta de ferramentais">and tooling queries</span>
-            </p>
-            <ul class="card__tags">
-              <li>Electron.js</li><li>Node.js</li><li>SQLite</li><li>JavaScript</li>
-            </ul>
-
-            <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-1-details">
-              <span class="card__more-label" data-en="See more" data-pt="Ver mais">See more</span>
-              <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
-            </button>
+            <div class="card__body">
+              <div class="card__top">
+                <span class="card__company">Cummins Inc</span>
+                <h3 class="card__title">Tooling Control App</h3>
+              </div>
+              <p class="card__desc"
+                data-en="Desktop application for managing the lifecycle of industrial tooling spread across hundreds of suppliers. Centralized data and documents into a single source of truth."
+                data-pt="Aplicação desktop para gestão do ciclo de vida de ferramentais industriais distribuídos em centenas de fornecedores. Centralizou dados e documentos em uma única fonte de verdade.">
+                Desktop application for managing the lifecycle of industrial tooling spread across hundreds of suppliers. Centralized data and documents into a single source of truth.
+              </p>
+              <div class="card__footer">
+                <ul class="card__tags">
+                  <li>Electron.js</li><li>Node.js</li><li>SQLite</li>
+                </ul>
+                <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-1-details">
+                  <span class="card__more-label" data-en="Details" data-pt="Ver detalhes">Details</span>
+                  <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-1-details">
-                <div class="card__media"><img src="assets/Projetos/Tooling%20control.png" alt="Tela do Tooling Control App" loading="lazy"></div>
+                <div class="card__media"><img src="assets/Projetos/Tooling%20control.png" alt="Tooling Control App screen" loading="lazy"></div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>
-                  <dd data-en="Internal desktop application (Cummins) to manage the lifecycle of industrial tooling spread across hundreds of suppliers." data-pt="Aplicação desktop interna (Cummins) para gerir o ciclo de vida de ferramentais industriais distribuídos em centenas de fornecedores.">Internal desktop application (Cummins) to manage the lifecycle of industrial tooling spread across hundreds of suppliers.</dd>
+                  <dd data-en="Internal desktop application (Cummins) to manage the lifecycle of industrial tooling spread across hundreds of suppliers, with multi-user support and automatic expiration alerts." data-pt="Aplicação desktop interna (Cummins) para gerir o ciclo de vida de ferramentais industriais em centenas de fornecedores, com suporte multiusuário e alertas automáticos de validade.">Internal desktop application (Cummins) to manage the lifecycle of industrial tooling spread across hundreds of suppliers, with multi-user support and automatic expiration alerts.</dd>
                   <dt data-en="Problem" data-pt="Problema">Problem</dt>
                   <dd data-en="Data and documents lived scattered across parallel spreadsheets, with no single source of truth or expiration control." data-pt="Dados e documentos viviam espalhados em planilhas paralelas, sem fonte única de verdade nem controle de validade.">Data and documents lived scattered across parallel spreadsheets, with no single source of truth or expiration control.</dd>
                   <dt>Stack</dt>
-                  <dd data-en="Electron.js, Node.js, SQLite and JavaScript." data-pt="Electron.js, Node.js, SQLite e JavaScript.">Electron.js, Node.js, SQLite and JavaScript.</dd>                </dl>
+                  <dd data-en="Electron.js, Node.js, SQLite, and JavaScript." data-pt="Electron.js, Node.js, SQLite e JavaScript.">Electron.js, Node.js, SQLite, and JavaScript.</dd>
+                </dl>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 2 -->
+          <!-- Project 2 -->
           <article class="card reveal">
-            <div class="card__top">
-              <h3 class="card__title">Supplier Score App</h3>
-              <span class="card__company">Cummins Inc</span>
+            <div class="card__poster">
+              <img src="assets/Projetos/supplier_score_app.png" alt="Supplier Score App" loading="lazy">
+              <span class="card__badge" data-count-to="1000" data-suffix="+">1,000+</span>
             </div>
-            <p class="card__desc"
-              data-en="System to consolidate scores and send performance to suppliers, unifying KPIs from multiple areas into a single interface. It replaced around 15 spreadsheets with a centralized application, institutionalizing the process and eliminating dependence on specific people."
-              data-pt="Sistema de consolidação de scores e envio de performance para fornecedores, unificando KPIs de múltiplas áreas em uma única interface. Substituiu cerca de 15 planilhas por uma aplicação centralizada, institucionalizando o processo e eliminando a dependência de pessoas específicas.">
-              System to consolidate scores and send performance to suppliers,
-              unifying KPIs from multiple areas into a single interface. It
-              replaced around 15 spreadsheets with a centralized application,
-              institutionalizing the process and eliminating dependence on
-              specific people.
-            </p>
-            <p class="card__metric">
-              <span class="card__metric-value" data-count-to="1000" data-suffix="+">1,000+</span>
-              <span class="card__metric-label" data-en="suppliers served" data-pt="fornecedores atendidos">suppliers served</span>
-            </p>
-            <ul class="card__tags">
-              <li>Tauri</li><li>TypeScript</li><li>HTML</li><li>CSS</li><li>SQLite</li>
-            </ul>
-
-            <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-2-details">
-              <span class="card__more-label" data-en="See more" data-pt="Ver mais">See more</span>
-              <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
-            </button>
+            <div class="card__body">
+              <div class="card__top">
+                <span class="card__company">Cummins Inc</span>
+                <h3 class="card__title">Supplier Score App</h3>
+              </div>
+              <p class="card__desc"
+                data-en="System to consolidate scores and send performance reports to suppliers, unifying KPIs from multiple areas into a single interface. Replaced around 15 manual spreadsheets."
+                data-pt="Sistema de consolidação de scores e envio de performance para fornecedores, unificando KPIs de múltiplas áreas em uma única interface. Substituiu cerca de 15 planilhas manuais.">
+                System to consolidate scores and send performance reports to suppliers, unifying KPIs from multiple areas into a single interface. Replaced around 15 manual spreadsheets.
+              </p>
+              <div class="card__footer">
+                <ul class="card__tags">
+                  <li>Tauri</li><li>TypeScript</li><li>SQLite</li>
+                </ul>
+                <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-2-details">
+                  <span class="card__more-label" data-en="Details" data-pt="Ver detalhes">Details</span>
+                  <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-2-details">
-                <div class="card__media"><img src="assets/Projetos/supplier_score_app.png" alt="Tela do Supplier Score App" loading="lazy"></div>
+                <div class="card__media"><img src="assets/Projetos/supplier_score_app.png" alt="Supplier Score App screen" loading="lazy"></div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>
                   <dd data-en="System (Cummins) to consolidate scores and send performance to suppliers, unifying KPIs from several areas into a single interface." data-pt="Sistema (Cummins) para consolidar scores e enviar performance a fornecedores, unificando KPIs de várias áreas em uma única interface.">System (Cummins) to consolidate scores and send performance to suppliers, unifying KPIs from several areas into a single interface.</dd>
                   <dt data-en="Problem" data-pt="Problema">Problem</dt>
                   <dd data-en="The process relied on around 15 spreadsheets and specific people, with no standardization or institutionalization." data-pt="O processo dependia de cerca de 15 planilhas e de pessoas específicas, sem padronização nem institucionalização.">The process relied on around 15 spreadsheets and specific people, with no standardization or institutionalization.</dd>
                   <dt>Stack</dt>
-                  <dd data-en="Tauri, TypeScript, HTML, CSS and SQLite." data-pt="Tauri, TypeScript, HTML, CSS e SQLite.">Tauri, TypeScript, HTML, CSS and SQLite.</dd>                </dl>
+                  <dd data-en="Tauri, TypeScript, HTML, CSS, and SQLite." data-pt="Tauri, TypeScript, HTML, CSS e SQLite.">Tauri, TypeScript, HTML, CSS, and SQLite.</dd>
+                </dl>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 3 -->
+          <!-- Project 3 -->
           <article class="card reveal">
-            <div class="card__top">
-              <h3 class="card__title" data-en="Fleet Route Optimization" data-pt="Otimização de Rotas de Frota">Fleet Route Optimization</h3>
-              <span class="card__company">Itiban Pescados</span>
+            <div class="card__poster">
+              <img src="assets/Projetos/delivery.png" alt="Fleet Route Optimization" loading="lazy">
+              <span class="card__badge" data-count-to="23" data-suffix="% diesel">-23%</span>
             </div>
-            <p class="card__desc"
-              data-en="Desktop application integrated with the Google Maps API to optimize delivery routes for the distribution fleet, accounting for delivery windows and real logistics constraints."
-              data-pt="Aplicativo desktop integrado à API do Google Maps para otimização de rotas de entrega da frota de distribuição, considerando janelas de entrega e restrições logísticas reais.">
-              Desktop application integrated with the Google Maps API to optimize
-              delivery routes for the distribution fleet, accounting for delivery
-              windows and real logistics constraints.
-            </p>
-            <p class="card__metric">
-              <span class="card__metric-value" data-count-to="23" data-suffix="%">23%</span>
-              <span class="card__metric-label" data-en="reduction in diesel consumption" data-pt="de redução no consumo de diesel">reduction in diesel consumption</span>
-            </p>
-            <ul class="card__tags">
-              <li>Python</li><li>PyQt6</li><li>Google Maps API</li>
-            </ul>
-
-            <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-3-details">
-              <span class="card__more-label" data-en="See more" data-pt="Ver mais">See more</span>
-              <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
-            </button>
+            <div class="card__body">
+              <div class="card__top">
+                <span class="card__company">Itiban Pescados</span>
+                <h3 class="card__title" data-en="Fleet Route Optimization" data-pt="Otimização de Rotas de Frota">Fleet Route Optimization</h3>
+              </div>
+              <p class="card__desc"
+                data-en="Desktop application integrated with the Google Maps API to optimize delivery routes for the distribution fleet, accounting for delivery windows and real logistics constraints."
+                data-pt="Aplicativo desktop integrado à API do Google Maps para otimização de rotas de entrega da frota de distribuição, considerando janelas de entrega e restrições logísticas reais.">
+                Desktop application integrated with the Google Maps API to optimize delivery routes for the distribution fleet, accounting for delivery windows and real logistics constraints.
+              </p>
+              <div class="card__footer">
+                <ul class="card__tags">
+                  <li>Python</li><li>PyQt6</li><li>Google Maps API</li>
+                </ul>
+                <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-3-details">
+                  <span class="card__more-label" data-en="Details" data-pt="Ver detalhes">Details</span>
+                  <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-3-details">
-                <div class="card__media"><img src="assets/Projetos/delivery.png" alt="Tela da otimização de rotas de frota" loading="lazy"></div>
+                <div class="card__media"><img src="assets/Projetos/delivery.png" alt="Fleet route optimization screen" loading="lazy"></div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>
                   <dd data-en="Desktop application (Itiban Pescados) to optimize the distribution fleet routes, integrated with the Google Maps API." data-pt="Aplicativo desktop (Itiban Pescados) para otimizar as rotas da frota de distribuição, integrado à API do Google Maps.">Desktop application (Itiban Pescados) to optimize the distribution fleet routes, integrated with the Google Maps API.</dd>
                   <dt data-en="Problem" data-pt="Problema">Problem</dt>
                   <dd data-en="Routes were defined manually, without systematically considering delivery windows and real logistics constraints." data-pt="As rotas eram definidas manualmente, sem considerar de forma sistemática janelas de entrega e restrições logísticas reais.">Routes were defined manually, without systematically considering delivery windows and real logistics constraints.</dd>
                   <dt>Stack</dt>
-                  <dd data-en="Python, PyQt6 and Google Maps API." data-pt="Python, PyQt6 e Google Maps API.">Python, PyQt6 and Google Maps API.</dd>                </dl>
+                  <dd data-en="Python, PyQt6, and Google Maps API." data-pt="Python, PyQt6 e Google Maps API.">Python, PyQt6, and Google Maps API.</dd>
+                </dl>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 4 -->
+          <!-- Project 4 -->
           <article class="card reveal">
-            <div class="card__top">
-              <h3 class="card__title" data-en="Tagify · SIF Labeling Automation" data-pt="Tagify · Automação de Etiquetagem SIF">Tagify · SIF Labeling Automation</h3>
-              <span class="card__company">Itiban Pescados</span>
+            <div class="card__poster">
+              <img src="assets/Projetos/Tagify_etiqueta.png" alt="Tagify Thermal Labeling App" loading="lazy">
+              <span class="card__badge" data-count-to="5000" data-suffix="+ / dia">5,000+</span>
             </div>
-            <p class="card__desc"
-              data-en="Automation of the SIF (Federal Inspection Service) labeling process, eliminating manual steps and standardizing the output for inspection compliance."
-              data-pt="Automação do processo de etiquetagem SIF (Serviço de Inspeção Federal), eliminando etapas manuais e padronizando o output para conformidade com a inspeção.">
-              Automation of the SIF (Federal Inspection Service) labeling process,
-              eliminating manual steps and standardizing the output for inspection
-              compliance.
-            </p>
-            <p class="card__metric">
-              <span class="card__metric-value">2h → 11 min</span>
-              <span class="card__metric-label" data-en="process time" data-pt="tempo de processo">process time</span>
-            </p>
-            <ul class="card__tags">
-              <li>Python</li>
-            </ul>
-
-            <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-4-details">
-              <span class="card__more-label" data-en="See more" data-pt="Ver mais">See more</span>
-              <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
-            </button>
+            <div class="card__body">
+              <div class="card__top">
+                <span class="card__company" data-en="Freelance · Full Stack" data-pt="Freelancer · Full Stack">Freelance · Full Stack</span>
+                <h3 class="card__title" data-en="Tagify · Thermal Labeling App" data-pt="Tagify · App de Etiquetas Térmicas">Tagify · Thermal Labeling App</h3>
+              </div>
+              <p class="card__desc"
+                data-en="Desktop thermal-labeling application integrated with the client's ERP, featuring serverless AWS cloud sync and offline local cache in SQLite."
+                data-pt="App desktop de etiquetas térmicas integrado ao ERP do cliente, com sincronização serverless na nuvem AWS e cache local offline em SQLite.">
+                Desktop thermal-labeling application integrated with the client's ERP, featuring serverless AWS cloud sync and offline local cache in SQLite.
+              </p>
+              <div class="card__footer">
+                <ul class="card__tags">
+                  <li>Tauri</li><li>React</li><li>TypeScript</li><li>AWS</li>
+                </ul>
+                <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-4-details">
+                  <span class="card__more-label" data-en="Details" data-pt="Ver detalhes">Details</span>
+                  <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-4-details">
-                <div class="card__media"><img src="assets/Projetos/Tagify_etiqueta.png" alt="Etiqueta gerada pela automação SIF" loading="lazy"></div>
+                <div class="card__media"><img src="assets/Projetos/Tagify_etiqueta.png" alt="Tagify thermal label output" loading="lazy"></div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>
-                  <dd data-en="Automation of the SIF (Federal Inspection Service) labeling process at Itiban Pescados." data-pt="Automação do processo de etiquetagem SIF (Serviço de Inspeção Federal) na Itiban Pescados.">Automation of the SIF (Federal Inspection Service) labeling process at Itiban Pescados.</dd>
-                  <dt data-en="Problem" data-pt="Problema">Problem</dt>
-                  <dd data-en="The process was manual and slow, with risk of inconsistency for inspection compliance." data-pt="O processo era manual e demorado, com risco de inconsistência para a conformidade com a inspeção.">The process was manual and slow, with risk of inconsistency for inspection compliance.</dd>
+                  <dd data-en="Desktop thermal-labeling application integrated with the client's ERP, used by 2 clients and more than 100 suppliers, printing 5,000+ labels per day with offline SQLite cache and serverless AWS cloud synchronization." data-pt="App desktop de etiquetas térmicas integrado ao ERP do cliente, usado por 2 clientes e mais de 100 fornecedores, com mais de 5.000 etiquetas impressas por dia, cache local offline em SQLite e sincronização serverless na AWS.">Desktop thermal-labeling application integrated with the client's ERP, used by 2 clients and more than 100 suppliers, printing 5,000+ labels per day with offline SQLite cache and serverless AWS cloud synchronization.</dd>
+                  <dt data-en="Architecture" data-pt="Arquitetura">Architecture</dt>
+                  <dd data-en="Serverless cloud sync built on AWS (Cognito, API Gateway, Lambda, DynamoDB, IAM) provisioned with SAM/CloudFormation, Aurora database, and offline-first local storage in SQLite." data-pt="Sincronização na nuvem serverless na AWS (Cognito, API Gateway, Lambda, DynamoDB, IAM) com SAM/CloudFormation, banco Aurora e cache local offline em SQLite.">Serverless cloud sync built on AWS (Cognito, API Gateway, Lambda, DynamoDB, IAM) provisioned with SAM/CloudFormation, Aurora database, and offline-first local storage in SQLite.</dd>
                   <dt>Stack</dt>
-                  <dd>Python.</dd>                </dl>
+                  <dd>Tauri, React, TypeScript, Rust, AWS (Cognito, API Gateway, Lambda, DynamoDB, Aurora, SAM/CloudFormation), SQLite.</dd>
+                </dl>
               </div>
             </div>
           </article>
 
+          <!-- Project 5 -->
+          <article class="card reveal">
+            <div class="card__poster">
+              <img src="assets/Projetos/pulsar.jpeg" alt="Pulsar" loading="lazy">
+              <span class="card__badge" data-en="+67% sales" data-pt="+67% vendas">+67% sales</span>
+            </div>
+            <div class="card__body">
+              <div class="card__top">
+                <span class="card__company">FG Assessoria Contábil</span>
+                <h3 class="card__title">Pulsar</h3>
+              </div>
+              <p class="card__desc"
+                data-en="Desktop application built to manage and organize client data, generate insights and analyses, and automate email outreach."
+                data-pt="Aplicação desktop desenvolvida para gerenciar e organizar dados de clientes, gerar insights e análises e realizar envios de e-mails.">
+                Desktop application built to manage and organize client data, generate insights and analyses, and automate email outreach.
+              </p>
+              <div class="card__footer">
+                <ul class="card__tags">
+                  <li>Python</li><li>TypeScript</li><li>SQL</li>
+                </ul>
+                <button class="card__more" type="button" aria-expanded="false" aria-controls="proj-5-details">
+                  <span class="card__more-label" data-en="Details" data-pt="Ver detalhes">Details</span>
+                  <svg class="card__more-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </button>
+              </div>
+            </div>
+            <div class="card__details-outer">
+              <div class="card__details" id="proj-5-details">
+                <div class="card__media"><img src="assets/Projetos/pulsar.jpeg" alt="Pulsar screen" loading="lazy"></div>
+                <dl class="case">
+                  <dt data-en="What it is" data-pt="O que é">What it is</dt>
+                  <dd data-en="Desktop application (FG Assessoria Contábil) built to manage and organize client data, deliver insights and analyses, and handle automated email sending." data-pt="Aplicação desktop (FG Assessoria Contábil) desenvolvida para gerenciar e organizar dados de clientes, gerar insights e análises e realizar envios de e-mails.">Desktop application (FG Assessoria Contábil) built to manage and organize client data, deliver insights and analyses, and handle automated email sending.</dd>
+                  <dt data-en="Impact &amp; Results" data-pt="Impacto e Resultados">Impact &amp; Results</dt>
+                  <dd data-en="As a result, the application helped identify customers most likely to purchase digital certificates, lifting sales from 87 to 145 (+67%) and raising the average ticket from R$ 196 to R$ 233." data-pt="Como resultado, a aplicação ajudou a identificar os clientes com maior propensão à compra de certificados digitais, impulsionando as vendas de 87 para 145 (+67%) e elevando o ticket médio de R$ 196 para R$ 233.">As a result, the application helped identify customers most likely to purchase digital certificates, lifting sales from 87 to 145 (+67%) and raising the average ticket from R$ 196 to R$ 233.</dd>
+                  <dt>Stack</dt>
+                  <dd data-en="Python, TypeScript, and SQL." data-pt="Python, TypeScript e SQL.">Python, TypeScript, and SQL.</dd>
+                </dl>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ===================================================== -->
-    <!-- 4. STACK TÉCNICO                                       -->
+    <!-- 4. TECH STACK                                         -->
     <!-- ===================================================== -->
     <section class="section" id="stack">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">03</span>
-          <h2 class="section__title" data-en="Tech stack" data-pt="Stack técnico">Tech stack</h2>
+          <span class="section__eyebrow">03 · Stack</span>
+          <h2 class="section__title" data-en="Tools &amp; technologies" data-pt="Ferramentas e tecnologias">Tools &amp; technologies</h2>
         </header>
 
         <div class="stack-grid">
@@ -676,113 +525,45 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 5. FORMAÇÃO E CERTIFICAÇÕES                            -->
+    <!-- 5. EDUCATION & CERTIFICATIONS                         -->
     <!-- ===================================================== -->
-    <section class="section" id="formacao">
+    <section class="section" id="education">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">04</span>
+          <span class="section__eyebrow" data-en="04 · Education" data-pt="04 · Formação">04 · Education</span>
           <h2 class="section__title" data-en="Education &amp; certifications" data-pt="Formação e certificações">Education &amp; certifications</h2>
         </header>
 
-        <div class="edu-grid">
-          <!-- Formação -->
+        <div class="edu-top">
           <div class="edu-col reveal">
             <h3 class="edu-col__title" data-en="Academic background" data-pt="Formação acadêmica">Academic background</h3>
             <ul class="edu-list">
               <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand edu-item__logo--image" role="img" aria-label="Universidade Presbiteriana Mackenzie">
+                <span class="edu-item__logo edu-item__logo--image" role="img" aria-label="Universidade Presbiteriana Mackenzie">
                   <img src="assets/Mackenzie.png" alt="" loading="lazy">
                 </span>
                 <div class="edu-item__body">
                   <p class="edu-item__role" data-en="Systems Analysis and Development" data-pt="Análise e Desenvolvimento de Sistemas">Systems Analysis and Development</p>
                   <p class="edu-item__org">Universidade Presbiteriana Mackenzie</p>
-                  <p class="edu-item__meta">2026 – 2028</p>
+                  <p class="edu-item__meta">2026 - 2028</p>
                 </div>
               </li>
               <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand edu-item__logo--image" role="img" aria-label="Universidade Cruzeiro do Sul">
+                <span class="edu-item__logo edu-item__logo--image" role="img" aria-label="Universidade Cruzeiro do Sul">
                   <img src="assets/UNICSUL.png" alt="" loading="lazy">
                 </span>
                 <div class="edu-item__body">
                   <p class="edu-item__role" data-en="Production Engineering" data-pt="Engenharia de Produção">Production Engineering</p>
                   <p class="edu-item__org">Universidade Cruzeiro do Sul</p>
-                  <p class="edu-item__meta">2022 – 2026 · GPA 9.12</p>
+                  <p class="edu-item__meta" data-en="2022 - 2026 · GPA 9.12" data-pt="2022 - 2026 · CR 9.12">2022 - 2026 · GPA 9.12</p>
                 </div>
               </li>
             </ul>
-
           </div>
 
-          <!-- Certificações + Idiomas -->
           <div class="edu-col reveal">
-            <h3 class="edu-col__title" data-en="Certifications" data-pt="Certificações">Certifications</h3>
+            <h3 class="edu-col__title" data-en="Languages" data-pt="Idiomas">Languages</h3>
             <ul class="edu-list">
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-google"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">Google Data Analytics</p>
-                  <p class="edu-item__org">Google</p>
-                </div>
-              </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-databricks"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">SQL Analytics on Databricks</p>
-                  <p class="edu-item__org">Databricks</p>
-                </div>
-              </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-databricks"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">Databricks Fundamentals</p>
-                  <p class="edu-item__org">Databricks</p>
-                </div>
-              </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-snowflake"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">Data Engineering</p>
-                  <p class="edu-item__org">Snowflake</p>
-                </div>
-              </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-aws"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">Introduction to Generative AI</p>
-                  <p class="edu-item__org">AWS</p>
-                </div>
-              </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--brand">
-                  <svg aria-hidden="true"><use href="#ic-agile"/></svg>
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role">Lean Six Sigma Yellow Belt</p>
-                  <p class="edu-item__org" data-en="Process improvement" data-pt="Melhoria de processos">Melhoria de processos</p>
-                </div>
-              </li>
-            </ul>
-
-            <h3 class="edu-col__title edu-col__title--spaced" data-en="Languages" data-pt="Idiomas">Languages</h3>
-            <ul class="edu-list">
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--code">PT</span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role" data-en="Portuguese" data-pt="Português">Portuguese</p>
-                  <p class="edu-item__meta" data-en="Native" data-pt="Nativo">Native</p>
-                </div>
-              </li>
               <li class="edu-item">
                 <span class="edu-item__logo edu-item__logo--code">EN</span>
                 <div class="edu-item__body">
@@ -793,120 +574,138 @@
               </li>
             </ul>
           </div>
-        
+        </div>
+
+        <div class="edu-certs reveal">
+          <h3 class="edu-col__title" data-en="Certifications" data-pt="Certificações">Certifications</h3>
+          <ul class="edu-list edu-list--certs">
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-google"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">Google Data Analytics</p>
+                <p class="edu-item__org">Google</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-databricks"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">SQL Analytics on Databricks</p>
+                <p class="edu-item__org">Databricks</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-databricks"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">Databricks Fundamentals</p>
+                <p class="edu-item__org">Databricks</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-snowflake"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">Data Engineering</p>
+                <p class="edu-item__org">Snowflake</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-aws"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">Introduction to Generative AI</p>
+                <p class="edu-item__org">AWS</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true"><use href="#ic-agile"/></svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">Lean Six Sigma Yellow Belt</p>
+                <p class="edu-item__org" data-en="Process improvement" data-pt="Melhoria de processos">Process improvement</p>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- ===================================================== -->
-    <!-- 6. HOBBIES                                             -->
+    <!-- 6. HOBBIES                                            -->
     <!-- ===================================================== -->
     <section class="section" id="hobbies">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">05</span>
+          <span class="section__eyebrow" data-en="05 · Off-screen" data-pt="05 · Fora da tela">05 · Off-screen</span>
           <h2 class="section__title">Hobbies</h2>
         </header>
 
         <div class="hobbies">
-          <!-- O Senhor dos Anéis & Sherlock Holmes -->
           <article class="hobby reveal">
             <span class="hobby__icon" aria-hidden="true">
-              <svg class="ic-book" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 6C10.3 4.9 7.8 4.3 4.5 4.3H3a.5.5 0 0 0-.5.5v13.4a.5.5 0 0 0 .5.5h1.5c2.9 0 5.2.5 7 1.6z"></path>
                 <path d="M12 6c1.7-1.1 4.2-1.7 7.5-1.7H21a.5.5 0 0 1 .5.5v13.4a.5.5 0 0 1-.5.5h-1.5c-2.9 0-5.2.5-7 1.6z"></path>
-                <path class="ic-book__page" d="M12 6.2c1.6-1 3.9-1.6 7-1.6h1a.4.4 0 0 1 .4.4v12.9a.4.4 0 0 1-.4.4h-1c-2.6 0-4.8.45-6.4 1.4z" fill="currentColor" fill-opacity="0.16"></path>
               </svg>
             </span>
-            <div class="hobby__body">
-              <h3 class="hobby__title" data-en="The Lord of the Rings &amp; Sherlock Holmes" data-pt="O Senhor dos Anéis &amp; Sherlock Holmes">The Lord of the Rings &amp; Sherlock Holmes</h3>
-              <p class="hobby__desc"
-                data-en="A fan of Tolkien and Conan Doyle. I love good stories, well-built worlds and tightly-woven mysteries."
-                data-pt="Fã de Tolkien e de Conan Doyle. Gosto de boas histórias, mundos bem construídos e mistérios bem amarrados.">
-                A fan of Tolkien and Conan Doyle. I love good stories, well-built
-                worlds and tightly-woven mysteries.
-              </p>
-            </div>
+            <h3 class="hobby__title" data-en="The Lord of the Rings &amp; Sherlock Holmes" data-pt="O Senhor dos Anéis &amp; Sherlock Holmes">The Lord of the Rings &amp; Sherlock Holmes</h3>
+            <p class="hobby__desc"
+              data-en="A fan of Tolkien and Conan Doyle. I love good stories, well-built worlds, and tightly-woven mysteries."
+              data-pt="Fã de Tolkien e de Conan Doyle. Gosto de boas histórias, mundos bem construídos e mistérios bem amarrados.">
+              A fan of Tolkien and Conan Doyle. I love good stories, well-built worlds, and tightly-woven mysteries.
+            </p>
           </article>
 
-          <!-- Impressão 3D -->
           <article class="hobby reveal">
             <span class="hobby__icon" aria-hidden="true">
-              <svg class="ic-printer" width="48" height="48" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 24V5h22v19"></path>
-                <line x1="5" y1="11" x2="27" y2="11"></line>
-                <rect x="3" y="24" width="26" height="4" rx="1"></rect>
-                <rect class="ic-printer__obj" x="13" y="18" width="6" height="6" rx="0.6" fill="currentColor" fill-opacity="0.22"></rect>
-                <g class="ic-printer__head">
-                  <rect x="13" y="9.5" width="6" height="3" rx="0.6"></rect>
-                  <path d="M14.5 12.5h3L16 15.5Z"></path>
-                </g>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
               </svg>
             </span>
-            <div class="hobby__body">
-              <h3 class="hobby__title" data-en="3D Printing" data-pt="Impressão 3D">3D Printing</h3>
-              <p class="hobby__desc"
-                data-en="I enjoy the whole process: from creating the 3D model to printing it, including calibrating and tinkering with the printer's own parts."
-                data-pt="Curto o processo inteiro: da criação do modelo 3D até a impressão, incluindo calibrar e mexer nas peças da própria impressora.">
-                I enjoy the whole process: from creating the 3D model to printing it,
-                including calibrating and tinkering with the printer's own parts.
-              </p>
-            </div>
+            <h3 class="hobby__title" data-en="3D Printing" data-pt="Impressão 3D">3D Printing</h3>
+            <p class="hobby__desc"
+              data-en="I enjoy the whole process: from creating the 3D model to printing it, including calibrating and tinkering with the printer's own parts."
+              data-pt="Curto o processo inteiro: da criação do modelo 3D até a impressão, incluindo calibrar e mexer nas peças da própria impressora.">
+              I enjoy the whole process: from creating the 3D model to printing it, including calibrating and tinkering with the printer's own parts.
+            </p>
           </article>
 
-          <!-- Cubo Mágico -->
           <article class="hobby reveal">
             <span class="hobby__icon" aria-hidden="true">
-              <svg class="ic-cube" width="48" height="48" viewBox="0 0 24 24" stroke-linejoin="round">
-                <rect x="2" y="2" width="20" height="20" rx="3.2" fill="#15191f"></rect>
-                <g class="ic-cube__stickers">
-                  <rect x="4.2" y="4.2" width="4.6" height="4.6" rx="1" fill="#e23636"></rect>
-                  <rect x="9.7" y="4.2" width="4.6" height="4.6" rx="1" fill="#f5f5f5"></rect>
-                  <rect x="15.2" y="4.2" width="4.6" height="4.6" rx="1" fill="#1f7ae0"></rect>
-                  <rect x="4.2" y="9.7" width="4.6" height="4.6" rx="1" fill="#18a558"></rect>
-                  <rect x="9.7" y="9.7" width="4.6" height="4.6" rx="1" fill="#f7c200"></rect>
-                  <rect x="15.2" y="9.7" width="4.6" height="4.6" rx="1" fill="#ff7a18"></rect>
-                  <rect x="4.2" y="15.2" width="4.6" height="4.6" rx="1" fill="#1f7ae0"></rect>
-                  <rect x="9.7" y="15.2" width="4.6" height="4.6" rx="1" fill="#e23636"></rect>
-                  <rect x="15.2" y="15.2" width="4.6" height="4.6" rx="1" fill="#18a558"></rect>
-                </g>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M9 3v18M15 3v18M3 9h18M3 15h18"></path>
               </svg>
             </span>
-            <div class="hobby__body">
-              <h3 class="hobby__title" data-en="Rubik's Cube" data-pt="Cubo Mágico">Rubik's Cube</h3>
-              <p class="hobby__desc"
-                data-en="I solve the Rubik's Cube as a hobby. Current record of <strong>42 seconds</strong> and improving."
-                data-pt="Resolvo cubo mágico por hobby. Recorde atual de <strong>42 segundos</strong> e melhorando.">
-                I solve the Rubik's Cube as a hobby. Current record of
-                <strong>42 seconds</strong> and improving.
-              </p>
-            </div>
+            <h3 class="hobby__title" data-en="Rubik's Cube" data-pt="Cubo Mágico">Rubik's Cube</h3>
+            <p class="hobby__desc"
+              data-en="I solve the Rubik's Cube as a hobby. Current record of <strong>42 seconds</strong> and improving."
+              data-pt="Resolvo cubo mágico por hobby. Recorde atual de <strong>42 segundos</strong> e melhorando.">
+              I solve the Rubik's Cube as a hobby. Current record of <strong>42 seconds</strong> and improving.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ===================================================== -->
-    <!-- 7. CONTATO                                             -->
+    <!-- 7. CONTACT                                            -->
     <!-- ===================================================== -->
-    <section class="section" id="contato">
+    <section class="section" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">06</span>
-          <h2 class="section__title" data-en="Contact" data-pt="Contato">Contact</h2>
+          <span class="section__eyebrow" data-en="06 · Contact" data-pt="06 · Contato">06 · Contact</span>
+          <h2 class="section__title" data-en="Let's talk" data-pt="Vamos conversar">Let's talk</h2>
         </header>
 
         <p class="contact__lead reveal"
-          data-en="Looking for someone who delivers from requirement to deployment? Let's talk. I reply quickly via email or LinkedIn."
-          data-pt="Procurando alguém que entrega da requisição ao deploy? Vamos conversar. Respondo rápido por e-mail ou LinkedIn.">
-          Looking for someone who delivers from requirement to deployment? Let's
-          talk. I reply quickly via email or LinkedIn.
+          data-en="Looking for someone who delivers from requirement to deployment? I reply quickly via email or LinkedIn."
+          data-pt="Procurando alguém que entrega do requisito ao deploy? Respondo rápido por e-mail ou LinkedIn.">
+          Looking for someone who delivers from requirement to deployment? I reply quickly via email or LinkedIn.
         </p>
 
         <div class="contact-grid">
           <a class="contact-card reveal" href="mailto:rafael.negrao.souza@gmail.com">
             <span class="contact-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
             </span>
             <span class="contact-card__label">Email</span>
             <span class="contact-card__value">rafael.negrao.souza@gmail.com</span>
@@ -914,7 +713,7 @@
 
           <a class="contact-card reveal" href="https://www.linkedin.com/in/rafael-negrao-de-souza" target="_blank" rel="noopener noreferrer">
             <span class="contact-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>
             </span>
             <span class="contact-card__label">LinkedIn</span>
             <span class="contact-card__value">in/rafael-negrao-de-souza</span>
@@ -922,7 +721,7 @@
 
           <a class="contact-card reveal" href="https://github.com/RafaelNegrao" target="_blank" rel="noopener noreferrer">
             <span class="contact-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"></path></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-github"/></svg>
             </span>
             <span class="contact-card__label">GitHub</span>
             <span class="contact-card__value">github.com/RafaelNegrao</span>
@@ -930,10 +729,10 @@
 
           <a class="contact-card reveal" href="https://wa.me/5511971872108" target="_blank" rel="noopener noreferrer">
             <span class="contact-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.157 5.335 5.494 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.157 5.335 5.494 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
             </span>
             <span class="contact-card__label">WhatsApp</span>
-            <span class="contact-card__value">(11) 97187-2108</span>
+            <span class="contact-card__value">+55 (11) 97187-2108</span>
           </a>
         </div>
       </div>
@@ -941,33 +740,31 @@
   </main>
 
   <!-- ===================================================== -->
-  <!-- 7. FOOTER                                              -->
+  <!-- FOOTER                                                -->
   <!-- ===================================================== -->
   <footer class="footer">
     <div class="container footer__inner">
-      <p class="footer__copy">
-        &copy; <span id="year"></span> Rafael Negrão de Souza
-      </p>
+      <p class="footer__copy">&copy; <span id="year"></span> Rafael Negrão de Souza</p>
     </div>
   </footer>
 
   <!-- ===================================================== -->
-  <!-- MODAL DE PROJETO                                       -->
+  <!-- PROJECT MODAL                                         -->
   <!-- ===================================================== -->
   <div class="modal" id="projectModal">
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal__close" type="button" aria-label="Fechar" data-modal-close>
+      <button class="modal__close" type="button" aria-label="Close" data-modal-close>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
       </button>
       <header class="modal__head">
-        <h3 class="modal__title" id="modalTitle"></h3>
         <span class="modal__company"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
       </header>
       <div class="modal__body"></div>
     </div>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
