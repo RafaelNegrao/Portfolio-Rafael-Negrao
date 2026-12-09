@@ -348,6 +348,9 @@
     }
 
     close() {
+      this.modal.querySelectorAll("video").forEach((video) => {
+        video.pause();
+      });
       this.modal.classList.remove("is-open");
       document.body.style.overflow = "";
       if (this.lastFocused && typeof this.lastFocused.focus === "function") {
