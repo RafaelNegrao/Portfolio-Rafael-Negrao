@@ -1239,6 +1239,22 @@ strong {
   display: block;
 }
 
+.card__media--gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: transparent;
+  border: none;
+  overflow: visible;
+}
+
+.card__media--gallery img {
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elev-2);
+}
+
 .case {
   display: flex;
   flex-direction: column;
