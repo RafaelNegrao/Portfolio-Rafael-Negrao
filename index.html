@@ -628,9 +628,33 @@
             </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-1-details">
-                <div class="card__media card__media--gallery">
-                  <img src="assets/Projetos/Tool1.jpeg" alt="Tooling Control App screen 1" loading="lazy">
-                  <img src="assets/Projetos/Toll2.png" alt="Tooling Control App screen 2" loading="lazy">
+                <div class="card__media card__media--carousel" data-gallery>
+                  <div class="media-carousel__viewport">
+                    <img class="media-carousel__slide is-active" src="assets/Projetos/Tool1.jpeg"
+                      alt="Tooling Control App screen 1" loading="lazy">
+                    <img class="media-carousel__slide" src="assets/Projetos/Toll2.png"
+                      alt="Tooling Control App screen 2" loading="lazy">
+                  </div>
+                  <button class="media-carousel__btn media-carousel__btn--prev" type="button" data-gallery-prev
+                    aria-label="Previous image">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m15 18-6-6 6-6"></path>
+                    </svg>
+                  </button>
+                  <button class="media-carousel__btn media-carousel__btn--next" type="button" data-gallery-next
+                    aria-label="Next image">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 6 6 6-6 6"></path>
+                    </svg>
+                  </button>
+                  <div class="media-carousel__dots" aria-label="Gallery pagination">
+                    <button class="media-carousel__dot is-active" type="button" data-gallery-dot="0"
+                      aria-label="Image 1"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="1"
+                      aria-label="Image 2"></button>
+                  </div>
                 </div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>

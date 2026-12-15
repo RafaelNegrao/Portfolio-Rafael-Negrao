@@ -297,6 +297,43 @@
     }
   }
 
+  class ModalGalleryController {
+    constructor(galleryEl) {
+      this.galleryEl = galleryEl;
+      this.slides = Array.from(galleryEl.querySelectorAll(".media-carousel__slide"));
+      this.dots = Array.from(galleryEl.querySelectorAll("[data-gallery-dot]"));
+      this.prevBtn = galleryEl.querySelector("[data-gallery-prev]");
+      this.nextBtn = galleryEl.querySelector("[data-gallery-next]");
+      this.currentIndex = 0;
+    }
+
+    init() {
+      if (this.slides.length <= 1) return;
+
+      if (this.prevBtn) {
+        this.prevBtn.addEventListener("click", () => this.goTo(this.currentIndex - 1));
+      }
+      if (this.nextBtn) {
+        this.nextBtn.addEventListener("click", () => this.goTo(this.currentIndex + 1));
+      }
+      this.dots.forEach((dot, idx) => {
+        dot.addEventListener("click", () => this.goTo(idx));
+      });
+    }
+
+    goTo(index) {
+      const total = this.slides.length;
+      this.currentIndex = ((index % total) + total) % total;
+
+      this.slides.forEach((slide, idx) => {
+        slide.classList.toggle("is-active", idx === this.currentIndex);
+      });
+      this.dots.forEach((dot, idx) => {
+        dot.classList.toggle("is-active", idx === this.currentIndex);
+      });
+    }
+  }
+
   class ProjectModalController {
     constructor(modal) {
       this.modal = modal;
@@ -338,6 +375,11 @@
       this.modal.querySelector(".modal__body").innerHTML = detailsEl
         ? detailsEl.innerHTML
         : "";
+
+      const galleryEl = this.modal.querySelector("[data-gallery]");
+      if (galleryEl) {
+        new ModalGalleryController(galleryEl).init();
+      }
 
       this.lastFocused = document.activeElement;
       this.modal.classList.add("is-open");
