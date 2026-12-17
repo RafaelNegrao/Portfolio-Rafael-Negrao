@@ -626,9 +626,54 @@
     }
   }
 
+  class VisitCounterController {
+    constructor(containerEl, countEl, apiUrl) {
+      this.containerEl = containerEl;
+      this.countEl = countEl;
+      this.apiUrl = apiUrl;
+      this.storageKey = "portfolio_unique_visit_v1";
+      this.count = null;
+    }
+
+    async init(getLang) {
+      if (!this.containerEl || !this.countEl || !this.apiUrl) return;
+
+      const alreadyCounted = Boolean(StorageService.get(this.storageKey, ""));
+      const method = alreadyCounted ? "GET" : "POST";
+
+      try {
+        const response = await fetch(this.apiUrl, { method });
+        if (!response.ok) return;
+
+        const data = await response.json();
+        if (typeof data.count !== "number") return;
+
+        if (!alreadyCounted) {
+          StorageService.set(this.storageKey, "1");
+        }
+
+        this.count = data.count;
+        this.render(getLang());
+        this.containerEl.hidden = false;
+      } catch (e) {
+        /* Keep hidden if the counter API is unreachable */
+      }
+    }
+
+    render(lang) {
+      if (this.count === null || !this.countEl) return;
+      const locale = lang === "en" ? "en-US" : "pt-BR";
+      this.countEl.textContent = this.count.toLocaleString(locale);
+    }
+  }
+
   /* ---------------------------------------------------
    * App initialization
    * --------------------------------------------------- */
+  // Cole aqui a URL da sua AWS Lambda Function URL ou API Gateway
+  const VISIT_COUNTER_API_URL =
+    "https://ftfw3wz54pjirm6e44jupupnuu0whorh.lambda-url.us-east-2.on.aws/";
+
   const yearEl = document.getElementById("year");
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
@@ -660,6 +705,11 @@
     document.querySelectorAll("main section[id]"),
     document.getElementById("projectModal")
   );
+  const visitCounterController = new VisitCounterController(
+    document.getElementById("visitCounter"),
+    document.getElementById("visitCount"),
+    VISIT_COUNTER_API_URL
+  );
 
   const i18nController = new I18nController(
     document.getElementById("langToggle"),
@@ -667,6 +717,7 @@
       themeController.apply(themeController.currentTheme, lang);
       navController.updateAriaLabel(lang);
       counterAnimator.refreshAll(lang);
+      visitCounterController.render(lang);
     }
   );
 
@@ -679,5 +730,6 @@
   modalController.init();
   carouselController.init();
   fullPageScrollController.init();
+  visitCounterController.init(getLang);
   i18nController.init();
 })();

@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
 
   <!-- Apply saved theme before paint to prevent flash -->
   <script>
@@ -303,8 +303,10 @@
         <div class="about">
           <div class="about__text reveal">
             <p
+              data-en="Hello, I'm a <strong>Junior Data Engineer</strong> with a degree in Production Engineering and currently studying Systems Analysis and Development, focused on data pipelines, automation, and systems integration."
               data-en="Hello, I'm a <strong>Junior Data Engineer</strong> with a degree in Industrial Engineering and currently studying Systems Analysis and Development, focused on data pipelines, automation, and systems integration."
               data-pt="Olá, sou <strong>Engenheiro de Dados Júnior</strong>, com formação em Engenharia de Produção e graduação em andamento em Análise e Desenvolvimento de Sistemas, com foco em pipelines de dados, automação e integração de sistemas.">
+              Hello, I'm a <strong>Junior Data Engineer</strong> with a degree in Production Engineering and
               Hello, I'm a <strong>Junior Data Engineer</strong> with a degree in Industrial Engineering and
               currently studying Systems Analysis and Development, focused on data pipelines, automation, and systems
               integration.
@@ -322,9 +324,11 @@
               <strong>AWS</strong> (Cognito, S3, EC2, API Gateway, Lambda, DynamoDB, and IAM).
             </p>
             <p
+              data-en="I currently study Systems Analysis and Development at Mackenzie and Cloud Computing at Escola da Nuvem, with hands-on labs in EC2, S3, IAM, and VPC. My Production Engineering background helps me understand the process and business problem before writing code."
               data-en="I currently study Systems Analysis and Development at Mackenzie and Cloud Computing at Escola da Nuvem, with hands-on labs in EC2, S3, IAM, and VPC. My Industrial Engineering background helps me understand the process and business problem before writing code."
               data-pt="Hoje estudo ADS no Mackenzie e Computação em Nuvem na Escola da Nuvem, com laboratórios de EC2, S3, IAM e VPC. Minha base em Engenharia de Produção me ajuda a entender o processo e o problema de negócio antes de escrever o código.">
               I currently study Systems Analysis and Development at Mackenzie and Cloud Computing at Escola da Nuvem,
+              with hands-on labs in EC2, S3, IAM, and VPC. My Production Engineering background helps me understand the
               with hands-on labs in EC2, S3, IAM, and VPC. My Industrial Engineering background helps me understand the
               process and business problem before writing code.
             </p>
@@ -945,6 +949,8 @@
                   <img src="assets/UNICSUL.png" alt="" loading="lazy">
                 </span>
                 <div class="edu-item__body">
+                  <p class="edu-item__role" data-en="Production Engineering" data-pt="Engenharia de Produção">Production
+                    Engineering</p>
                   <p class="edu-item__role" data-en="Industrial Engineering" data-pt="Engenharia de Produção">Industrial Engineering</p>
                   <p class="edu-item__org">Universidade Cruzeiro do Sul</p>
                   <p class="edu-item__meta">2022 - 2026</p>
@@ -1176,6 +1182,15 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__copy">&copy; <span id="year"></span> Rafael Negrão de Souza</p>
+      <p class="footer__visits" id="visitCounter" hidden>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+        <span class="footer__visits-count" id="visitCount">0</span>
+        <span class="footer__visits-label" data-en="unique visits" data-pt="visitas únicas">unique visits</span>
+      </p>
     </div>
   </footer>
 
@@ -1199,7 +1214,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 
 </html>
