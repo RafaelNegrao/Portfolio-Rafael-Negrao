@@ -1141,7 +1141,11 @@ strong {
 .footer__visits {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
   font-size: 0.84rem;
   color: var(--text-muted);
 }
