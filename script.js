@@ -325,11 +325,20 @@
       const total = this.slides.length;
       this.currentIndex = ((index % total) + total) % total;
 
+      this.pauseInactiveVideos();
       this.slides.forEach((slide, idx) => {
         slide.classList.toggle("is-active", idx === this.currentIndex);
       });
       this.dots.forEach((dot, idx) => {
         dot.classList.toggle("is-active", idx === this.currentIndex);
+      });
+    }
+
+    pauseInactiveVideos() {
+      this.slides.forEach((slide, idx) => {
+        if (idx !== this.currentIndex && slide.tagName === "VIDEO") {
+          slide.pause();
+        }
       });
     }
   }
