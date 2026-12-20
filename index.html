@@ -620,7 +620,8 @@
           <!-- Project 3: TodoCompanion -->
           <article class="card reveal">
             <div class="card__poster">
-              <img src="assets/Projetos/TODOCompanion/todocompanion-cover.png" alt="TodoCompanion" loading="lazy">
+              <img src="assets/Projetos/TODOCompanion/todocompanion-showcase-01-capa.png" alt="TodoCompanion"
+                loading="lazy">
               <span class="card__badge" data-en="AI Agent" data-pt="Agente de IA">AI Agent</span>
             </div>
             <div class="card__body">
@@ -653,10 +654,56 @@
             </div>
             <div class="card__details-outer">
               <div class="card__details" id="proj-6-details">
-                <div class="card__media">
-                  <video src="assets/Projetos/TODOCompanion/TODOCompanion.mp4"
-                    poster="assets/Projetos/TODOCompanion/todocompanion-cover.png"
-                    controls playsinline preload="metadata"></video>
+                <div class="card__media card__media--carousel" data-gallery>
+                  <div class="media-carousel__viewport">
+                    <video class="media-carousel__slide is-active"
+                      src="assets/Projetos/TODOCompanion/TODOCompanion.mp4"
+                      poster="assets/Projetos/TODOCompanion/todocompanion-showcase-01-capa.png"
+                      controls playsinline preload="metadata"></video>
+                    <img class="media-carousel__slide"
+                      src="assets/Projetos/TODOCompanion/todocompanion-showcase-01-capa.png"
+                      alt="TodoCompanion cover" loading="lazy">
+                    <img class="media-carousel__slide"
+                      src="assets/Projetos/TODOCompanion/todocompanion-showcase-02-canvas-fluxos.png"
+                      alt="TodoCompanion canvas and workflows" loading="lazy">
+                    <img class="media-carousel__slide"
+                      src="assets/Projetos/TODOCompanion/todocompanion-showcase-03-agente-ia.png"
+                      alt="TodoCompanion AI agent" loading="lazy">
+                    <img class="media-carousel__slide"
+                      src="assets/Projetos/TODOCompanion/todocompanion-showcase-04-visao-tela.png"
+                      alt="TodoCompanion screen vision" loading="lazy">
+                    <img class="media-carousel__slide"
+                      src="assets/Projetos/TODOCompanion/todocompanion-showcase-05-tradutor.png"
+                      alt="TodoCompanion translator" loading="lazy">
+                  </div>
+                  <button class="media-carousel__btn media-carousel__btn--prev" type="button" data-gallery-prev
+                    aria-label="Previous media">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m15 18-6-6 6-6"></path>
+                    </svg>
+                  </button>
+                  <button class="media-carousel__btn media-carousel__btn--next" type="button" data-gallery-next
+                    aria-label="Next media">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m9 6 6 6-6 6"></path>
+                    </svg>
+                  </button>
+                  <div class="media-carousel__dots" aria-label="Gallery pagination">
+                    <button class="media-carousel__dot is-active" type="button" data-gallery-dot="0"
+                      aria-label="Demo video"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="1"
+                      aria-label="Image 1"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="2"
+                      aria-label="Image 2"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="3"
+                      aria-label="Image 3"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="4"
+                      aria-label="Image 4"></button>
+                    <button class="media-carousel__dot" type="button" data-gallery-dot="5"
+                      aria-label="Image 5"></button>
+                  </div>
                 </div>
                 <dl class="case">
                   <dt data-en="What it is" data-pt="O que é">What it is</dt>
@@ -674,6 +721,22 @@
                   <dt>Stack</dt>
                   <dd data-en="REST API, JavaScript, and AI Agent." data-pt="API REST, JavaScript e Agente de IA.">REST
                     API, JavaScript, and AI Agent.</dd>
+                  <dt data-en="Repository" data-pt="Repositório">Repository</dt>
+                  <dd>
+                    <a class="case__link" href="https://github.com/RafaelNegrao/TodoApp" target="_blank"
+                      rel="noopener noreferrer">
+                      <svg class="case__link-icon" width="16" height="16" aria-hidden="true">
+                        <use href="#ic-github" />
+                      </svg>
+                      <span data-en="View on GitHub" data-pt="Ver no GitHub">View on GitHub</span>
+                      <svg class="case__link-ext" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M7 17 17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg>
+                    </a>
+                  </dd>
                 </dl>
               </div>
             </div>
