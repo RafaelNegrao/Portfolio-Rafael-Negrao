@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=14" />
+  <link rel="stylesheet" href="style.css?v=21" />
 
   <!-- Apply saved theme before paint to prevent flash -->
   <script>
@@ -183,6 +183,12 @@
   </svg>
 
   <!-- ===================================================== -->
+  <!-- SCROLL PROGRESS & SECTION DOTS                        -->
+  <!-- ===================================================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <nav class="section-dots" id="sectionDots" aria-label="Section navigation"></nav>
+
+  <!-- ===================================================== -->
   <!-- NAVIGATION                                            -->
   <!-- ===================================================== -->
   <header class="site-header" id="top">
@@ -197,6 +203,7 @@
       <ul class="nav__menu" id="navMenu">
         <li><a href="#hero" class="nav__link" data-en="Main" data-pt="Início">Main</a></li>
         <li><a href="#about" class="nav__link" data-en="About" data-pt="Sobre">About</a></li>
+        <li><a href="#experience" class="nav__link" data-en="Experience" data-pt="Experiência">Experience</a></li>
         <li><a href="#projects" class="nav__link" data-en="Projects" data-pt="Projetos">Projects</a></li>
         <li><a href="#stack" class="nav__link">Stack</a></li>
         <li><a href="#education" class="nav__link" data-en="Education" data-pt="Formação">Education</a></li>
@@ -392,13 +399,89 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 3. PROJECTS                                           -->
+    <!-- 3. EXPERIENCE                                         -->
+    <!-- ===================================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__eyebrow" data-en="02 · Experience" data-pt="02 · Experiência">02 · Experience</span>
+          <h2 class="section__title" data-en="Professional journey" data-pt="Trajetória profissional">Professional
+            journey</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <h3 class="timeline__role" data-en="Data Analytics Intern" data-pt="Estágio em Data Analytics">Data
+                  Analytics Intern</h3>
+                <span class="timeline__period" data-en="04/2025 – Present" data-pt="04/2025 – Atual">04/2025 –
+                  Present</span>
+              </div>
+              <p class="timeline__company">Cummins Inc</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <h3 class="timeline__role" data-en="Data Analyst" data-pt="Analista de Dados">Data Analyst</h3>
+                <span class="timeline__period">08/2023 – 02/2025</span>
+              </div>
+              <p class="timeline__company">FG Assessoria Contábil</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <h3 class="timeline__role" data-en="Full Stack Developer" data-pt="Desenvolvedor Full Stack">Full Stack
+                  Developer</h3>
+                <span class="timeline__period">01/2023 – 07/2023</span>
+              </div>
+              <p class="timeline__company" data-en="Tagify (Freelance)" data-pt="Tagify (Freelancer)">Tagify (Freelance)
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <h3 class="timeline__role" data-en="Production Coordinator" data-pt="Coordenador de Produção">Production
+                  Coordinator</h3>
+                <span class="timeline__period">04/2019 – 12/2022</span>
+              </div>
+              <p class="timeline__company">Itiban Pescados</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__header">
+                <h3 class="timeline__role" data-en="Administrative Assistant" data-pt="Auxiliar Administrativo">
+                  Administrative Assistant</h3>
+                <span class="timeline__period">2014 – 2019</span>
+              </div>
+              <p class="timeline__company">Itiban Pescados</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 4. PROJECTS                                           -->
     <!-- ===================================================== -->
     <section class="section" id="projects">
       <div class="container">
         <header class="section__head projects-head reveal">
           <div>
-            <span class="section__eyebrow" data-en="02 · Projects" data-pt="02 · Projetos">02 · Projects</span>
+            <span class="section__eyebrow" data-en="03 · Projects" data-pt="03 · Projetos">03 · Projects</span>
             <h2 class="section__title" data-en="Selected work" data-pt="Projetos em destaque">Selected work</h2>
           </div>
           <div class="carousel-nav" aria-label="Projects carousel controls">
@@ -1105,12 +1188,12 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 4. TECH STACK                                         -->
+    <!-- 5. TECH STACK                                         -->
     <!-- ===================================================== -->
     <section class="section" id="stack">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__eyebrow">03 · Stack</span>
+          <span class="section__eyebrow">04 · Stack</span>
           <h2 class="section__title" data-en="Tools &amp; technologies" data-pt="Ferramentas e tecnologias">Tools &amp;
             technologies</h2>
         </header>
@@ -1215,65 +1298,132 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 5. EDUCATION & CERTIFICATIONS                         -->
+    <!-- 6. EDUCATION & CERTIFICATIONS                         -->
     <!-- ===================================================== -->
     <section class="section" id="education">
       <div class="container">
-        <header class="section__head reveal">
-          <span class="section__eyebrow" data-en="04 · Education" data-pt="04 · Formação">04 · Education</span>
-          <h2 class="section__title" data-en="Education &amp; certifications" data-pt="Formação e certificações">
-            Education &amp; certifications</h2>
+        <header class="section__head edu-head reveal">
+          <div>
+            <span class="section__eyebrow" data-en="05 · Education" data-pt="05 · Formação">05 · Education</span>
+            <h2 class="section__title" data-en="Education &amp; certifications" data-pt="Formação e certificações">
+              Education &amp; certifications</h2>
+          </div>
+          <div class="edu-lang" aria-label="Language proficiency">
+            <span class="edu-lang__code">EN</span>
+            <div class="edu-lang__info">
+              <span class="edu-lang__name" data-en="English · B2 Intermediate"
+                data-pt="Inglês · B2 Intermediário">English · B2 Intermediate</span>
+              <span class="edu-lang__org">United Idiomas</span>
+            </div>
+          </div>
         </header>
 
         <div class="edu-top">
           <div class="edu-col reveal">
             <h3 class="edu-col__title" data-en="Academic background" data-pt="Formação acadêmica">Academic background
             </h3>
-            <ul class="edu-list">
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--image" role="img"
-                  aria-label="Universidade Presbiteriana Mackenzie">
-                  <img src="assets/Mackenzie.png" alt="" loading="lazy">
+            <ol class="timeline timeline--icons">
+              <li class="timeline__item">
+                <span class="timeline__dot timeline__dot--icon timeline__dot--progress" role="img"
+                  aria-label="In progress" title="In progress / Em andamento">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 7v5l3 2"></path>
+                  </svg>
                 </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role" data-en="Systems Analysis and Development"
-                    data-pt="Análise e Desenvolvimento de Sistemas">Systems Analysis and Development</p>
-                  <p class="edu-item__org">Universidade Presbiteriana Mackenzie</p>
-                  <p class="edu-item__meta">2026 - 2028</p>
+                <div class="timeline__card timeline__card--edu">
+                  <span class="edu-item__logo edu-item__logo--image" role="img"
+                    aria-label="Escola Politécnica da USP">
+                    <img src="assets/POLI_USP.png" alt="" loading="lazy">
+                  </span>
+                  <div class="edu-item__body">
+                    <div class="timeline__header">
+                      <p class="timeline__role" data-en="MBA, Software Engineering"
+                        data-pt="MBA, Engenharia de Software">MBA, Software Engineering</p>
+                      <span class="timeline__period">12/2026 – 12/2028</span>
+                    </div>
+                    <p class="edu-item__org" data-en="Escola Politécnica da USP"
+                      data-pt="Escola Politécnica da USP">Escola Politécnica da USP</p>
+                  </div>
                 </div>
               </li>
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--image" role="img" aria-label="Universidade Cruzeiro do Sul">
-                  <img src="assets/UNICSUL.png" alt="" loading="lazy">
-                </span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role" data-en="Industrial Engineering" data-pt="Engenharia de Produção">Industrial
-                    Engineering</p>
-                  <p class="edu-item__org">Universidade Cruzeiro do Sul</p>
-                  <p class="edu-item__meta">2022 - 2026</p>
-                </div>
-              </li>
-            </ul>
-          </div>
 
-          <div class="edu-col reveal">
-            <h3 class="edu-col__title" data-en="Languages" data-pt="Idiomas">Languages</h3>
-            <ul class="edu-list">
-              <li class="edu-item">
-                <span class="edu-item__logo edu-item__logo--code">EN</span>
-                <div class="edu-item__body">
-                  <p class="edu-item__role" data-en="English" data-pt="Inglês">English</p>
-                  <p class="edu-item__org">United Idiomas</p>
-                  <p class="edu-item__meta" data-en="B2 Intermediate" data-pt="B2 Intermediário">B2 Intermediate</p>
+              <li class="timeline__item">
+                <span class="timeline__dot timeline__dot--icon timeline__dot--progress" role="img"
+                  aria-label="In progress" title="In progress / Em andamento">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 7v5l3 2"></path>
+                  </svg>
+                </span>
+                <div class="timeline__card timeline__card--edu">
+                  <span class="edu-item__logo edu-item__logo--image" role="img"
+                    aria-label="Universidade Presbiteriana Mackenzie">
+                    <img src="assets/Mackenzie.png" alt="" loading="lazy">
+                  </span>
+                  <div class="edu-item__body">
+                    <div class="timeline__header">
+                      <p class="timeline__role" data-en="Associate Degree, Systems Analysis and Development"
+                        data-pt="Tecnólogo, Análise e Desenvolvimento de Sistemas">Associate Degree, Systems Analysis
+                        and Development</p>
+                      <span class="timeline__period">06/2026 – 12/2028</span>
+                    </div>
+                    <p class="edu-item__org">Universidade Presbiteriana Mackenzie</p>
+                  </div>
                 </div>
               </li>
-            </ul>
+
+              <li class="timeline__item">
+                <span class="timeline__dot timeline__dot--icon timeline__dot--done" role="img"
+                  aria-label="Completed" title="Completed / Concluído">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m5 12.5 4.5 4.5L19 7"></path>
+                  </svg>
+                </span>
+                <div class="timeline__card timeline__card--edu">
+                  <span class="edu-item__logo edu-item__logo--image" role="img"
+                    aria-label="Universidade Cruzeiro do Sul">
+                    <img src="assets/UNICSUL.png" alt="" loading="lazy">
+                  </span>
+                  <div class="edu-item__body">
+                    <div class="timeline__header">
+                      <p class="timeline__role" data-en="Bachelor's, Industrial Engineering"
+                        data-pt="Bacharelado, Engenharia de Produção">Bachelor's, Industrial Engineering</p>
+                      <span class="timeline__period">02/2022 – 12/2026</span>
+                    </div>
+                    <p class="edu-item__org">Universidade Cruzeiro do Sul</p>
+                  </div>
+                </div>
+              </li>
+            </ol>
           </div>
         </div>
 
         <div class="edu-certs reveal">
           <h3 class="edu-col__title" data-en="Certifications" data-pt="Certificações">Certifications</h3>
           <ul class="edu-list edu-list--certs">
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true">
+                  <use href="#ic-aws" />
+                </svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role" data-en="Cloud Computing Fundamentals (AWS re/Start)"
+                  data-pt="Fundamentos de Computação em Nuvem (AWS re/Start)">Cloud Computing Fundamentals (AWS re/Start)</p>
+                <p class="edu-item__org">Escola da Nuvem · 2026</p>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__logo"><svg aria-hidden="true">
+                  <use href="#ic-aws" />
+                </svg></span>
+              <div class="edu-item__body">
+                <p class="edu-item__role">AWS Serverless, Data Streaming &amp; Data Lakehouse</p>
+                <p class="edu-item__org">AWS</p>
+              </div>
+            </li>
             <li class="edu-item">
               <span class="edu-item__logo"><svg aria-hidden="true">
                   <use href="#ic-google" />
@@ -1335,12 +1485,12 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 6. HOBBIES                                            -->
+    <!-- 7. HOBBIES                                            -->
     <!-- ===================================================== -->
     <section class="section" id="hobbies">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__eyebrow" data-en="05 · Off-screen" data-pt="05 · Fora da tela">05 · Off-screen</span>
+          <span class="section__eyebrow" data-en="06 · Off-screen" data-pt="06 · Fora da tela">06 · Off-screen</span>
           <h2 class="section__title">Hobbies</h2>
         </header>
 
@@ -1405,12 +1555,12 @@
     </section>
 
     <!-- ===================================================== -->
-    <!-- 7. CONTACT                                            -->
+    <!-- 8. CONTACT                                            -->
     <!-- ===================================================== -->
     <section class="section" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__eyebrow" data-en="06 · Contact" data-pt="06 · Contato">06 · Contact</span>
+          <span class="section__eyebrow" data-en="07 · Contact" data-pt="07 · Contato">07 · Contact</span>
           <h2 class="section__title" data-en="Let's talk" data-pt="Vamos conversar">Let's talk</h2>
         </header>
 
@@ -1510,7 +1660,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=9"></script>
 </body>
 
 </html>

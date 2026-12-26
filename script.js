@@ -253,17 +253,116 @@
 
       const observer = new IntersectionObserver(
         (entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              obs.unobserve(entry.target);
-            }
+          const visible = entries.filter((entry) => entry.isIntersecting);
+          visible.forEach((entry, index) => {
+            const delay = Math.min(index * 70, 420);
+            entry.target.style.transitionDelay = `${delay}ms`;
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
           });
         },
-        { threshold: 0.12 }
+        { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
       );
 
       this.elements.forEach((el) => observer.observe(el));
+    }
+  }
+
+  class ScrollProgressController {
+    constructor(barEl) {
+      this.barEl = barEl;
+      this.ticking = false;
+    }
+
+    init() {
+      if (!this.barEl) return;
+      this.update();
+      window.addEventListener("scroll", () => this.requestUpdate(), { passive: true });
+      window.addEventListener("resize", () => this.requestUpdate(), { passive: true });
+    }
+
+    requestUpdate() {
+      if (this.ticking) return;
+      this.ticking = true;
+      requestAnimationFrame(() => {
+        this.update();
+        this.ticking = false;
+      });
+    }
+
+    update() {
+      const maxScroll =
+        document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+      this.barEl.style.transform = `scaleX(${progress.toFixed(4)})`;
+    }
+  }
+
+  class SectionDotsController {
+    constructor(containerEl, sections, onSelect) {
+      this.containerEl = containerEl;
+      this.sections = Array.from(sections);
+      this.onSelect = onSelect;
+      this.dots = [];
+      this.ticking = false;
+    }
+
+    init() {
+      if (!this.containerEl || !this.sections.length) return;
+      this.renderDots();
+      this.updateActive();
+      window.addEventListener("scroll", () => this.requestUpdate(), { passive: true });
+      window.addEventListener("resize", () => this.requestUpdate(), { passive: true });
+    }
+
+    renderDots() {
+      const fragment = document.createDocumentFragment();
+      this.sections.forEach((section, index) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "section-dots__dot";
+        dot.setAttribute("aria-label", this.getSectionLabel(section));
+        dot.addEventListener("click", () => this.onSelect(index));
+        this.dots.push(dot);
+        fragment.appendChild(dot);
+      });
+      this.containerEl.appendChild(fragment);
+    }
+
+    getSectionLabel(section) {
+      const heading = section.querySelector(".section__title, .hero__name");
+      return heading ? heading.textContent.trim() : section.id;
+    }
+
+    requestUpdate() {
+      if (this.ticking) return;
+      this.ticking = true;
+      requestAnimationFrame(() => {
+        this.updateActive();
+        this.ticking = false;
+      });
+    }
+
+    updateActive() {
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+      let activeIndex = 0;
+
+      if (atBottom) {
+        activeIndex = this.sections.length - 1;
+      } else {
+        const mid = window.scrollY + window.innerHeight * 0.4;
+        for (let i = 0; i < this.sections.length; i++) {
+          if (mid >= this.sections[i].offsetTop) {
+            activeIndex = i;
+          }
+        }
+      }
+
+      this.dots.forEach((dot, idx) => {
+        dot.classList.toggle("is-active", idx === activeIndex);
+      });
     }
   }
 
@@ -710,9 +809,25 @@
     document.getElementById("projPrev"),
     document.getElementById("projNext")
   );
+  const mainSections = document.querySelectorAll("main section[id]");
   const fullPageScrollController = new FullPageScrollController(
-    document.querySelectorAll("main section[id]"),
+    mainSections,
     document.getElementById("projectModal")
+  );
+  const scrollProgressController = new ScrollProgressController(
+    document.getElementById("scrollProgress")
+  );
+  const sectionDotsController = new SectionDotsController(
+    document.getElementById("sectionDots"),
+    mainSections,
+    (index) => {
+      if (fullPageScrollController.isEnabled()) {
+        fullPageScrollController.scrollToSection(index);
+      } else {
+        const section = mainSections[index];
+        if (section) section.scrollIntoView({ behavior: "smooth" });
+      }
+    }
   );
   const visitCounterController = new VisitCounterController(
     document.getElementById("visitCounter"),
@@ -739,6 +854,8 @@
   modalController.init();
   carouselController.init();
   fullPageScrollController.init();
+  scrollProgressController.init();
+  sectionDotsController.init();
   visitCounterController.init(getLang);
   i18nController.init();
 })();
