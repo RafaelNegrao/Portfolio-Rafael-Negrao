@@ -18,6 +18,7 @@ html {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {
@@ -479,8 +480,6 @@ strong {
   aspect-ratio: 800 / 887;
   background: transparent;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
 }
 
 .hero__portrait img {
@@ -1003,6 +1002,7 @@ strong {
 }
 
 @media (max-width: 780px) {
+
   .edu-top,
   .edu-list--certs {
     grid-template-columns: 1fr;
