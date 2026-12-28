@@ -1958,6 +1958,24 @@ class PortfolioAssistant {
     this.sendQuery(preview, this.buildJobFitPrompt(trimmed));
   }
 
+  sleepWithAbort(ms, signal) {
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(resolve, ms);
+      if (!signal) return;
+      const onAbort = () => {
+        clearTimeout(timer);
+        reject(Object.assign(new Error("Aborted"), { name: "AbortError" }));
+      };
+      if (signal.aborted) onAbort();
+      else signal.addEventListener("abort", onAbort, { once: true });
+    });
+  }
+
+  isTransientError(res, data) {
+    const errMsg = String((data && data.error) || "");
+    return [429, 502, 503, 504].includes(res.status) || /503|502|504|429|unavailable|overloaded|temporar/i.test(errMsg);
+  }
+
   async postToLambda(message, signal) {
     const toneNote = "(Chame-o só de Rafael) ";
     const sendOnce = async (text) => {
@@ -1967,19 +1985,30 @@ class PortfolioAssistant {
         signal,
         body: JSON.stringify({ message: text, history: this.history })
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       return { res, data };
     };
 
+    const sendWithRetry = async (text) => {
+      let result = await sendOnce(text);
+      const delays = [1200, 2400];
+      for (const waitMs of delays) {
+        if (result.res.ok || !this.isTransientError(result.res, result.data)) break;
+        await this.sleepWithAbort(waitMs, signal);
+        result = await sendOnce(text);
+      }
+      return result;
+    };
+
     const fullMsg = `${toneNote}${message}`;
-    let result = await sendOnce(fullMsg);
+    let result = await sendWithRetry(fullMsg);
 
     if (!result.res.ok && result.res.status === 400 && fullMsg.length > 380) {
       const isJobFit = /Nota de alinhamento:/i.test(message);
       const compact = isJobFit
         ? `Em 3ª pessoa sobre o Rafael, use tópicos: **Sobre a vaga**, **Pontos alinhados** (bullets), **Pontos não alinhados** (bullets) e **Nota: XX/100**. Vaga: ${message.split("Vaga:\n").pop().replace(/\s+/g, " ").trim()}`.slice(0, 380)
         : message.replace(/\s+/g, " ").trim().slice(0, 380);
-      result = await sendOnce(compact);
+      result = await sendWithRetry(compact);
     }
     return result;
   }
@@ -2009,7 +2038,10 @@ class PortfolioAssistant {
       typingRow.remove();
 
       if (!res.ok) {
-        this.appendBotMessage(data.error || "O assistente está temporariamente indisponível. Tente novamente em instantes.");
+        const msg = this.isTransientError(res, data)
+          ? "O modelo de IA está temporariamente sobrecarregado. Tente novamente em alguns segundos."
+          : (data.error || "O assistente está temporariamente indisponível. Tente novamente em instantes.");
+        this.appendBotMessage(msg, [{ label: "Tentar novamente", kind: "starter", run: () => this.evaluateJobUrl(url, extraNote) }]);
         return;
       }
 
@@ -2272,7 +2304,10 @@ class PortfolioAssistant {
       typingRow.remove();
 
       if (!res.ok) {
-        this.appendBotMessage(data.error || "O assistente está temporariamente indisponível. Tente novamente em instantes.");
+        const msg = this.isTransientError(res, data)
+          ? "O modelo de IA está temporariamente sobrecarregado. Tente novamente em alguns segundos."
+          : (data.error || "O assistente está temporariamente indisponível. Tente novamente em instantes.");
+        this.appendBotMessage(msg, [{ label: "Tentar novamente", kind: "starter", run: () => this.sendQuery(displayMessage, apiMessage) }]);
         return;
       }
 
@@ -2288,7 +2323,9 @@ class PortfolioAssistant {
       if (err && err.name === "AbortError") {
         this.appendBotMessage("Resposta interrompida.");
       } else {
-        this.appendBotMessage("Não foi possível conectar ao servidor na AWS agora. Verifique se está acessando por `http://127.0.0.1:8090` ou tente novamente.");
+        this.appendBotMessage("Não foi possível conectar ao assistente agora. Tente novamente em instantes.", [
+          { label: "Tentar novamente", kind: "starter", run: () => this.sendQuery(displayMessage, apiMessage) }
+        ]);
       }
     } finally {
       this.abortController = null;
