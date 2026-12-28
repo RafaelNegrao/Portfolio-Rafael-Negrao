@@ -1738,6 +1738,9 @@ class PortfolioAssistant {
     });
 
     this.renderWelcome();
+    if (window.innerWidth <= 860) {
+      this.close();
+    }
   }
 
   autoResizeInput() {
@@ -1805,6 +1808,7 @@ class PortfolioAssistant {
   }
 
   handleTourState(running, finished = false) {
+    this.panel.classList.toggle("is-touring", running);
     this.tourBtn.classList.toggle("is-running", running);
     this.tourBtn.textContent = running ? "■ Parar" : "▶ Guiar";
     this.titleEl.textContent = running ? "Apresentação automática" : "Assistente";
@@ -1869,6 +1873,9 @@ class PortfolioAssistant {
   handleTourFocus(step) {
     if (!step.highlight) return;
     const el = document.querySelector(step.highlight);
+    if (el && window.innerWidth <= 860) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
     this.highlightElement(el, step.durationMs + 400);
   }
 
