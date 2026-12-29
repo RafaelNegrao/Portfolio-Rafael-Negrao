@@ -1194,13 +1194,14 @@ document.getElementById("app").innerHTML = `
           <h2 class="sec-title">Certificações</h2>
         </div>
       </header>
-      <div class="certs-grid">
+      <div class="certs-grid" id="certsGrid">
         ${DATA.certifications.map((c) => `
           <div class="spot cert-card anim">
             <b>${c.title}</b>
             <small>${c.org}</small>
           </div>`).join("")}
       </div>
+      <button class="certs-more" id="certsToggle" type="button" aria-expanded="false">Ver todas (${DATA.certifications.length}) ↓</button>
     </div>
   </section>
 
@@ -1291,6 +1292,17 @@ document.getElementById("navBurger").addEventListener("click", () => {
   const open = document.getElementById("navLinks").classList.toggle("is-open");
   document.getElementById("navBurger").classList.toggle("is-open", open);
 });
+
+/* Mobile Certifications Expand Toggle */
+const certsToggleBtn = document.getElementById("certsToggle");
+const certsGridEl = document.getElementById("certsGrid");
+if (certsToggleBtn && certsGridEl) {
+  certsToggleBtn.addEventListener("click", () => {
+    const expanded = certsGridEl.classList.toggle("is-expanded");
+    certsToggleBtn.setAttribute("aria-expanded", String(expanded));
+    certsToggleBtn.textContent = expanded ? "Mostrar menos ↑" : `Ver todas (${DATA.certifications.length}) ↓`;
+  });
+}
 
 /* ---------------------------------------------------
  * 4. Technical & Recruiter AI Assistant (SOLID / OOP)

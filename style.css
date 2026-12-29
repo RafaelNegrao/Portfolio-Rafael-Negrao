@@ -949,6 +949,10 @@ button {
   white-space: nowrap;
 }
 
+.certs-more {
+  display: none;
+}
+
 /* =====================================================
    * 7. HOBBIES & 8. CONTATO (4 cards como antes)
    * ===================================================== */
@@ -2319,24 +2323,62 @@ button {
 
   /* Certifications & Hobbies */
   .certs-grid {
-    gap: 0.55rem;
+    gap: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
   }
 
   .cert-card {
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.2rem;
-    padding: 0.68rem 0.85rem;
-    border-radius: 12px;
+    gap: 0.16rem;
+    padding: 0.65rem 0.9rem;
+    border: none;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    border-radius: 0;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .cert-card:last-child {
+    border-bottom: none;
+  }
+
+  .certs-grid:not(.is-expanded) .cert-card:nth-child(n + 5) {
+    display: none;
+  }
+
+  .certs-grid:not(.is-expanded) .cert-card:nth-child(4) {
+    border-bottom: none;
   }
 
   .cert-card b {
-    font-size: 0.84rem;
+    font-size: 0.83rem;
     line-height: 1.3;
   }
 
   .cert-card small {
-    font-size: 0.69rem;
+    font-size: 0.68rem;
+  }
+
+  .certs-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.65rem;
+    padding: 0.52rem 0.85rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    cursor: pointer;
   }
 
   .hobbies {
