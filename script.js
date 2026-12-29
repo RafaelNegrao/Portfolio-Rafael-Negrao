@@ -1738,9 +1738,6 @@ class PortfolioAssistant {
     });
 
     this.renderWelcome();
-    if (window.innerWidth <= 860) {
-      this.close();
-    }
   }
 
   autoResizeInput() {
