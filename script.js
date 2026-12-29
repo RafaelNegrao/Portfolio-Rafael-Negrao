@@ -824,10 +824,38 @@ class BladesShowcase {
           window.portfolioAssistant.stopTour();
         }
         const idx = Number(el.dataset.blade);
-        if (idx === this.active) window.PortfolioModal.open(this.projects[idx].id);
-        else this.select(idx);
+        if (window.innerWidth <= 860 || idx === this.active) {
+          window.PortfolioModal.open(this.projects[idx].id);
+        } else {
+          this.select(idx);
+        }
       });
     });
+
+    let scrollSyncTimer = null;
+    host.addEventListener("scroll", () => {
+      if (window.innerWidth > 860) return;
+      if (scrollSyncTimer) clearTimeout(scrollSyncTimer);
+      scrollSyncTimer = setTimeout(() => {
+        const cards = Array.from(host.querySelectorAll("[data-blade]"));
+        const center = host.scrollLeft + host.clientWidth / 2;
+        let closestIdx = this.active;
+        let bestDist = Infinity;
+        cards.forEach((card, i) => {
+          const cardCenter = card.offsetLeft + card.offsetWidth / 2;
+          const dist = Math.abs(cardCenter - center);
+          if (dist < bestDist) {
+            bestDist = dist;
+            closestIdx = i;
+          }
+        });
+        if (closestIdx !== this.active) {
+          this.active = closestIdx;
+          cards.forEach((c, i) => c.classList.toggle("is-open", i === this.active));
+          this.updateCounter();
+        }
+      }, 60);
+    }, { passive: true });
 
     host.querySelectorAll("[data-open-modal]").forEach((btn) => {
       btn.addEventListener("click", (e) => {
@@ -851,7 +879,16 @@ class BladesShowcase {
   select(idx) {
     const n = this.projects.length;
     this.active = ((idx % n) + n) % n;
-    document.querySelectorAll("[data-blade]").forEach((el, i) => el.classList.toggle("is-open", i === this.active));
+    const cards = document.querySelectorAll("[data-blade]");
+    cards.forEach((el, i) => el.classList.toggle("is-open", i === this.active));
+    if (window.innerWidth <= 860 && cards[this.active]) {
+      const host = document.getElementById("bladesHost");
+      const card = cards[this.active];
+      if (host) {
+        const targetLeft = card.offsetLeft - (host.clientWidth - card.offsetWidth) / 2;
+        host.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+      }
+    }
     this.updateCounter();
   }
 
