@@ -34,7 +34,7 @@
       linkedin: "https://www.linkedin.com/in/rafael-negrao-de-souza",
       github: "https://github.com/RafaelNegrao",
       aboutParagraphs: [
-        "Sou <strong>Engenheiro de Dados Júnior</strong>, formado em Engenharia de Produção, cursando Análise e Desenvolvimento de Sistemas no Mackenzie e MBA em Engenharia de Software na Escola Politécnica da USP.",
+        "Sou <strong>Engenheiro de Dados Júnior</strong>, formado em Engenharia de Produção e cursando Análise e Desenvolvimento de Sistemas no Mackenzie.",
         "Iniciei minha trajetória liderando operações como Coordenador de Produção e migrei para tecnologia atuando com análise de dados, automação em <strong>Python, SQL e VBA</strong> e desenvolvimento de sistemas desktop com <strong>Electron, Tauri, TypeScript e Node.js</strong>.",
         "Na Cummins, criei o Supplier Score App (com agente de IA integrado) e o Tooling Control App para gestão do ciclo de vida de ferramentais industriais, além de pipelines Python/Oracle para Power BI. Como freelancer, desenvolvi o Tagify com sincronização serverless na <strong>AWS</strong>."
       ],
@@ -184,7 +184,6 @@
       { title: "Ferramentas & IA", items: ["Git & GitHub", "Docker", "Gemini API", "Claude API", "Excel Avançado (VBA)", "MapLibre GL / OSRM"] }
     ],
     education: [
-      { title: "MBA, Engenharia de Software", org: "Escola Politécnica da USP", period: "12/2026 – 12/2028", done: false, logo: "assets/POLI_USP.png" },
       { title: "Tecnólogo, Análise e Desenvolvimento de Sistemas", org: "Universidade Presbiteriana Mackenzie", period: "06/2026 – 12/2028", done: false, logo: "assets/Mackenzie.png" },
       { title: "Bacharelado, Engenharia de Produção", org: "Universidade Cruzeiro do Sul", period: "02/2022 – 12/2026", done: true, logo: "assets/UNICSUL.png" }
     ],
@@ -1518,7 +1517,7 @@ const AUTO_TOUR_STEPS = [
     durationMs: 6200,
     focusDelayMs: 480,
     highlight: "#education .tl-item",
-    text: "Engenheiro de Produção formado, cursando **ADS no Mackenzie** e **MBA em Engenharia de Software na Poli-USP**, com **Inglês B2**."
+    text: "Engenheiro de Produção formado e cursando **ADS no Mackenzie**, com **Inglês B2**."
   },
   {
     sec: 5,
@@ -2301,7 +2300,7 @@ class PortfolioAssistant {
 
     const sectionMatchers = [
       { id: "experience", label: "Ver Experiência →", keys: ["cummins", "fg assessoria", "carreira", "experiência"] },
-      { id: "education", label: "Ver Formação →", keys: ["poli-usp", "usp", "mackenzie", "mba", "formação"] },
+      { id: "education", label: "Ver Formação →", keys: ["mackenzie", "cruzeiro do sul", "engenharia de produção", "formação"] },
       { id: "certifications", label: "Ver Certificações →", keys: ["aws re/start", "databricks", "snowflake", "certifica"] },
       { id: "contact", label: "Ir para Contato →", keys: ["linkedin", "whatsapp", "e-mail", "email", "contato"] }
     ];
